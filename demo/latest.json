@@ -1,11 +1,11 @@
 {
-  "version": "10.0.2",
-  "notes": "AMES BETA DEMO 10.00.02: NovaLIX is now in the demo; Geoff Basic (Geoff answers without an AI connection); NovaLIX comes back from Line Up & Wait; AI faces with AI/AIA tags \u2014 Chippy on hover tips and pop-ups, Geoff's face in the Workspace.",
-  "pub_date": "2026-11-29T03:22:25Z",
+  "version": "10.0.20",
+  "notes": "AMES BETA DEMO 10.00.20: all the AMES fixes up to DEV 10.0.20 (password eye buttons, windows stay open when you click outside, hotkey fixes, new ??user?? in COS); updates now install quietly: one 'AMES is updating' screen, then AMES restarts by itself; put in your own name after you sign in (your password stays demo).",
+  "pub_date": "2026-12-09T03:34:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU20vcVkwb0JuMUd2Wk9wcnVIZlltdHVMczJVb1BjNmtaSmNndzV6b1VGN1FJZHdyNkhQcDZlS0NjTjVDQ1FCR1Z5bjl6cXpTTllKZjZFYkZvZlpXUkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyNTQ1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yX3g2NC1zZXR1cC5leGUKbXVmYnJ6RDVQTEloR3BINU54S2t6YjhRYmlqTWdTTEtOVDdRaGNicHRrMkkrMmZLdnpodVZxZ1gzT1psUHJ1MXVNWE0zaGEzYklYVGsrd2FlY0d2QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.2/AMES_BETA_DEMO_10.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3NMOE84bDlOclc5Y0hnaEdiRXVudkJaVWZhUDJJd2xkU2IzdnBvQjY1d1drWEhERzdhR1VtenI3c2pIajMrVWJzS2lLb3htcjY0ZFFQTnhsUzNXaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg3MjQ0CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yMF94NjQtc2V0dXAuZXhlCitkZE9oazQwNXlLVDVNeGd3N2hnYXIxb3BGS3hsNmk3dGNNU0grYXVicXRkQ3RnNXh1TEZOeCt3cHhyZkVYOXVQczA2eWpldEZ4VUgwUThUT0NQVUJnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.20/AMES_BETA_DEMO_10.0.20_x64-setup.exe"
     }
   }
 }

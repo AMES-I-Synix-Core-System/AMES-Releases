@@ -1,11 +1,11 @@
 {
-  "version": "10.0.20",
-  "notes": "AMES BETA DEMO 10.00.20: all the AMES fixes up to DEV 10.0.20 (password eye buttons, windows stay open when you click outside, hotkey fixes, new ??user?? in COS); updates now install quietly: one 'AMES is updating' screen, then AMES restarts by itself; put in your own name after you sign in (your password stays demo).",
-  "pub_date": "2026-12-09T03:34:05Z",
+  "version": "10.0.25",
+  "notes": "BETA DEMO 10.00.25: Admin/Dev sign-in back on the sign-in screen (Other), checked by G.U.I.L.D.; A/D door locked for testers",
+  "pub_date": "2026-12-10T22:03:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3NMOE84bDlOclc5Y0hnaEdiRXVudkJaVWZhUDJJd2xkU2IzdnBvQjY1d1drWEhERzdhR1VtenI3c2pIajMrVWJzS2lLb3htcjY0ZFFQTnhsUzNXaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg3MjQ0CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yMF94NjQtc2V0dXAuZXhlCitkZE9oazQwNXlLVDVNeGd3N2hnYXIxb3BGS3hsNmk3dGNNU0grYXVicXRkQ3RnNXh1TEZOeCt3cHhyZkVYOXVQczA2eWpldEZ4VUgwUThUT0NQVUJnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.20/AMES_BETA_DEMO_10.0.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2dLWXllWitwTEhzTWdlb0RweC9lSDd0T1hBV3RzLzBhV2JNT3RONzE5dURIemxoUlJDYjhkdDk1ZGI3SXlrcGVoS0dUeVhJQUpMeUxmOUk2dzdaRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMTg2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yNV94NjQtc2V0dXAuZXhlCmZOTklEdml2OHJ5L1I1Y2YrVXFjekk5MENBcS9HNEFKK0xGalFrak9Bb3ROb3JkcWxFR1NCcGdCV014NnlKcHZIMUk1ZkUvYTBIUUpoU3V5cTFQdUFnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.25/AMES_BETA_DEMO_10.0.25_x64-setup.exe"
     }
   }
 }

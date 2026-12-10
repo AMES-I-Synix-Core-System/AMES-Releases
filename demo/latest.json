@@ -1,11 +1,11 @@
 {
-  "version": "10.0.25",
-  "notes": "BETA DEMO 10.00.25: Admin/Dev sign-in back on the sign-in screen (Other), checked by G.U.I.L.D.; A/D door locked for testers",
-  "pub_date": "2026-12-10T22:03:06Z",
+  "version": "10.0.26",
+  "notes": "BETA DEMO 10.00.26: Global Sync + G.U.I.L.D. # in My Profile",
+  "pub_date": "2026-12-10T23:52:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2dLWXllWitwTEhzTWdlb0RweC9lSDd0T1hBV3RzLzBhV2JNT3RONzE5dURIemxoUlJDYjhkdDk1ZGI3SXlrcGVoS0dUeVhJQUpMeUxmOUk2dzdaRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMTg2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yNV94NjQtc2V0dXAuZXhlCmZOTklEdml2OHJ5L1I1Y2YrVXFjekk5MENBcS9HNEFKK0xGalFrak9Bb3ROb3JkcWxFR1NCcGdCV014NnlKcHZIMUk1ZkUvYTBIUUpoU3V5cTFQdUFnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.25/AMES_BETA_DEMO_10.0.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2d6cDA5WmI2Z3ZYdE1hUWpJNE4wa09JUEo4aE1Gc2JCN2srMkNwcDJvamtmb1NVYjhQSWhmSFNiL0tzVVdaQXM5WGJUa1ZpcVNBeWpCUHlHQ012Y3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ2NzQ0CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yNl94NjQtc2V0dXAuZXhlClNVODcyMGpJWDYwNDIvcm1jdllzYnpMZ2VTRzYraTl6NnBta0xUYit4SzRlQ3hpdWRHT3UxMy80ZExZanVaaFN4NWEvd3pKUkgxd3kxaG1kQVlEUER3PT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.26/AMES_BETA_DEMO_10.0.26_x64-setup.exe"
     }
   }
 }

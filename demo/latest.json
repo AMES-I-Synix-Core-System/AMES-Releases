@@ -1,11 +1,11 @@
 {
-  "version": "10.0.27",
-  "notes": "BETA DEMO 10.00.27: one-screen G.U.I.L.D. sign-in + ADD A COMPUTER",
-  "pub_date": "2026-12-11T01:27:23Z",
+  "version": "10.0.28",
+  "notes": "BETA DEMO 10.00.28: G.U.I.L.D. one panel + packet file",
+  "pub_date": "2026-12-11T02:58:47Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2drdDhMMy9EZXR2aVUzSTZ4ZzJEZ1ZOZnRTMFpvbXRya0I3UjZ5cGZkNzNGdXlFbnJjdnhwV2IrbTBCbHByUVhBMFdMQjhuWHRIRlRmTXphT2Jia3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUyNDQyCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yN194NjQtc2V0dXAuZXhlCjNPN3E5dkVzTzdTZCtEcjdiYzZSVmlGSS9MMzd2R0N0anZnQk9sdHRQaC91aHN5RkRBT0pJYS9rdm1scU9DYjdRRnZkNG16TnoxQzlrckxaeU56TkNRPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.27/AMES_BETA_DEMO_10.0.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2kxT045WnhUeWNydURGSnEwUmgrSkdGcmpkU1lQOHhTZXJBN0JwSzFvMi9RQkRFZkZBZkx6N1cvdDdlaC9UQi9LdDlzMVN2alI3QkdNTU5pdmd5aXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU3OTI2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yOF94NjQtc2V0dXAuZXhlCkxad3IxaExyRmNIZEtMTHhyYXFGZUFWaXhhTng2b214bHVCZkowc05ha1NRUjlFOHRnSlB3NG5wS2RyWERUSWg4aU8yb0RFTWFZMktQclBpdllUNkRRPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.28/AMES_BETA_DEMO_10.0.28_x64-setup.exe"
     }
   }
 }

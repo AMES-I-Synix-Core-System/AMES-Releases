@@ -1,11 +1,11 @@
 {
-  "version": "10.0.31",
-  "notes": "BETA DEMO 10.00.31: My Profile comes along",
-  "pub_date": "2026-12-11T08:11:26Z",
+  "version": "10.0.32",
+  "notes": "BETA DEMO 10.00.32: COS highlight and copy - COPY icon, Ctrl + A / C / V (and Ctrl + P paste).",
+  "pub_date": "2026-12-11T18:19:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3NSeGtkMlVKUVhjZzlteEpCV29hVUZIWWFPNWVBaEZWa0ZJcHNnTDZ3YVh1N0kySk1GK250cGJLU2FGbGxWRzB5QTl4OVFQNWFsQVBzQkREWkZiT0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc2Njg1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zMV94NjQtc2V0dXAuZXhlCnlXdnEzWGYrVGJDY2RGNVk5Q3psd2hCZTNKM1FEZE9tZjhHSkgwMGhPUFBHZmtYQXdYNU1pdVkrM05IL0ZlN011djhxaVNENTE5YlYrSTN3TXF1Z0JRPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.31/AMES_BETA_DEMO_10.0.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2hrTzhQeDdqOHdncnZxRmZJaWR6SGpyQzlia1pjMGNSUTUyRlhVa1dQVmxQZExjclBkSDlTMmcxbGxQbEFGcEt6cndIaXltcHR3ZkNWcHJUS3NEcUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzMTkyCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zMl94NjQtc2V0dXAuZXhlCjZldy9JY0xWTy9FeVdYK0l2ekxObWpiKy81SHh2NUV4Wk9peENOdEk1dy9vWnJja2hkTGhnT1MwUmhIRE5DQXR1T004R0FwZjc5YzA3RUtqblZCTUNnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.32/AMES_BETA_DEMO_10.0.32_x64-setup.exe"
     }
   }
 }

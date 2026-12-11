@@ -1,11 +1,11 @@
 {
-  "version": "10.0.28",
-  "notes": "BETA DEMO 10.00.28: G.U.I.L.D. one panel + packet file",
-  "pub_date": "2026-12-11T02:58:47Z",
+  "version": "10.0.29",
+  "notes": "BETA DEMO 10.00.29",
+  "pub_date": "2026-12-11T03:42:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2kxT045WnhUeWNydURGSnEwUmgrSkdGcmpkU1lQOHhTZXJBN0JwSzFvMi9RQkRFZkZBZkx6N1cvdDdlaC9UQi9LdDlzMVN2alI3QkdNTU5pdmd5aXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU3OTI2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yOF94NjQtc2V0dXAuZXhlCkxad3IxaExyRmNIZEtMTHhyYXFGZUFWaXhhTng2b214bHVCZkowc05ha1NRUjlFOHRnSlB3NG5wS2RyWERUSWg4aU8yb0RFTWFZMktQclBpdllUNkRRPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.28/AMES_BETA_DEMO_10.0.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2hnT1BzczJSV1Z2bmdqRUtTNFpESkMwOG4xZlpicGkvMTkwaS9ka01DRGZacXdvU3dMU2xJZHZYaEtUZTdCSUFtTVZ2VTNwWFFXbVZwQU4rWUpUS1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYwNTQyCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4yOV94NjQtc2V0dXAuZXhlCmN5SVdyS0VrQlVOcEtnazJ0S0xYdEhvZGxoTHFqREVtTC9TRmR5U0htWGRTNGE2T1B0VU1BeW9Wb3FKQXNaaXRRNUZaNGgyOUhFT2NwVEpzVDhDcUFnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.29/AMES_BETA_DEMO_10.0.29_x64-setup.exe"
     }
   }
 }

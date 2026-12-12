@@ -1,11 +1,11 @@
 {
-  "version": "10.0.32",
-  "notes": "BETA DEMO 10.00.32: COS highlight and copy - COPY icon, Ctrl + A / C / V (and Ctrl + P paste).",
-  "pub_date": "2026-12-11T18:19:52Z",
+  "version": "10.0.33",
+  "notes": "BETA DEMO 10.00.33: Navbar 2.0 - Power (AMES triangle) before Chippy, locked / movable icons, NB1 / NB2 flip, right-click Lock / Unlock.",
+  "pub_date": "2026-12-12T01:37:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2hrTzhQeDdqOHdncnZxRmZJaWR6SGpyQzlia1pjMGNSUTUyRlhVa1dQVmxQZExjclBkSDlTMmcxbGxQbEFGcEt6cndIaXltcHR3ZkNWcHJUS3NEcUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzMTkyCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zMl94NjQtc2V0dXAuZXhlCjZldy9JY0xWTy9FeVdYK0l2ekxObWpiKy81SHh2NUV4Wk9peENOdEk1dy9vWnJja2hkTGhnT1MwUmhIRE5DQXR1T004R0FwZjc5YzA3RUtqblZCTUNnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.32/AMES_BETA_DEMO_10.0.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2lIYzZONGlabHF5SFB6S2ZISUdGMXh1Z1dlb0JHYytxMGd1UDhrMWIyQjZTUXg0Ni9BSDBJT2UwNW5Bc2VvbmUrS3B1VVFuOVlCMEpxVC9MTDZVendFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM5NDU3CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zM194NjQtc2V0dXAuZXhlCm5zZm56USs4SWdMSWZuRUt3UWlxZnJrZU56SjRLOTBZam4zTGR4VFBobUVUamcrTXhieVlIN2c1WGtjNkluWENiSWVZUi84TGgzeVBPT1dZWWtvREJnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.33/AMES_BETA_DEMO_10.0.33_x64-setup.exe"
     }
   }
 }

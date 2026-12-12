@@ -1,11 +1,11 @@
 {
-  "version": "10.0.33",
-  "notes": "BETA DEMO 10.00.33: Navbar 2.0 - Power (AMES triangle) before Chippy, locked / movable icons, NB1 / NB2 flip, right-click Lock / Unlock.",
-  "pub_date": "2026-12-12T01:37:37Z",
+  "version": "10.0.34",
+  "notes": "BETA DEMO 10.00.34: AMES Vault - your passwords sealed with your AMES password; IMPORT from KeePassXC; BACKUP.",
+  "pub_date": "2026-12-12T05:51:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2lIYzZONGlabHF5SFB6S2ZISUdGMXh1Z1dlb0JHYytxMGd1UDhrMWIyQjZTUXg0Ni9BSDBJT2UwNW5Bc2VvbmUrS3B1VVFuOVlCMEpxVC9MTDZVendFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM5NDU3CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zM194NjQtc2V0dXAuZXhlCm5zZm56USs4SWdMSWZuRUt3UWlxZnJrZU56SjRLOTBZam4zTGR4VFBobUVUamcrTXhieVlIN2c1WGtjNkluWENiSWVZUi84TGgzeVBPT1dZWWtvREJnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.33/AMES_BETA_DEMO_10.0.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3RMQ1pObTBvbmRyL2dXNmY5TnN5cjlwRFZwWjdOMkdGN2xEaTMrd3ZaMGw4VFNqeDdvaEpHbm5DaVZOaXZJT05JMFlNSVJYMmJsck1MNmVVdlNHOVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU0Njc1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zNF94NjQtc2V0dXAuZXhlCkdsNlQvZ3VRT1VQcitiMGtvRkFjOHFTay9aYm5vOEhHQUJxVjVUemhqR3FOWkZIMThLK1Z5RUJibjF3cjY0ZVJ5VjM2M1RWM01NT2laQkpIcTVoZER3PT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.34/AMES_BETA_DEMO_10.0.34_x64-setup.exe"
     }
   }
 }

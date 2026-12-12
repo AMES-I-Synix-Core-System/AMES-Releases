@@ -1,11 +1,11 @@
 {
-  "version": "10.0.34",
-  "notes": "BETA DEMO 10.00.34: AMES Vault - your passwords sealed with your AMES password; IMPORT from KeePassXC; BACKUP.",
-  "pub_date": "2026-12-12T05:51:16Z",
+  "version": "10.0.35",
+  "notes": "BETA DEMO 10.00.35: AKEXS - the AMES Authenticator. Sign-in codes kept in the Vault.",
+  "pub_date": "2026-12-12T06:23:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3RMQ1pObTBvbmRyL2dXNmY5TnN5cjlwRFZwWjdOMkdGN2xEaTMrd3ZaMGw4VFNqeDdvaEpHbm5DaVZOaXZJT05JMFlNSVJYMmJsck1MNmVVdlNHOVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU0Njc1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zNF94NjQtc2V0dXAuZXhlCkdsNlQvZ3VRT1VQcitiMGtvRkFjOHFTay9aYm5vOEhHQUJxVjVUemhqR3FOWkZIMThLK1Z5RUJibjF3cjY0ZVJ5VjM2M1RWM01NT2laQkpIcTVoZER3PT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.34/AMES_BETA_DEMO_10.0.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2g4WFJ1YmxLQXVqbklldkd3MG1sbTl6Q1F6RGw1d21uMUwrbVBQcElVOFd1REFGZnpTcTI2MlNtSmEwb2d6UlV6TWc4dmhaNFBiTWlOYVI3d3lsWndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU2NTg1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zNV94NjQtc2V0dXAuZXhlCnRzVmJOMzFEYlNmL2cweGJGNkp1aUxwMWg2WEV0RmM4YXczYTBieTlWOGYwZzhQa1pPZzd3c2JPQzFTK1R5R2ZSdkt0a0R3VURmbFZjZUZEaCtLdUJnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.35/AMES_BETA_DEMO_10.0.35_x64-setup.exe"
     }
   }
 }

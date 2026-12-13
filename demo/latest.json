@@ -1,11 +1,11 @@
 {
-  "version": "10.0.35",
-  "notes": "BETA DEMO 10.00.35: AKEXS - the AMES Authenticator. Sign-in codes kept in the Vault.",
-  "pub_date": "2026-12-12T06:23:06Z",
+  "version": "10.0.36",
+  "notes": "BETA DEMO 10.00.36: the Nav bar in a new order - NovaLIX, Time with a clock, a bigger Search glass, the flip arrow always there.",
+  "pub_date": "2026-12-13T11:17:32Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2g4WFJ1YmxLQXVqbklldkd3MG1sbTl6Q1F6RGw1d21uMUwrbVBQcElVOFd1REFGZnpTcTI2MlNtSmEwb2d6UlV6TWc4dmhaNFBiTWlOYVI3d3lsWndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU2NTg1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zNV94NjQtc2V0dXAuZXhlCnRzVmJOMzFEYlNmL2cweGJGNkp1aUxwMWg2WEV0RmM4YXczYTBieTlWOGYwZzhQa1pPZzd3c2JPQzFTK1R5R2ZSdkt0a0R3VURmbFZjZUZEaCtLdUJnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.35/AMES_BETA_DEMO_10.0.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU21ncldQdUtiMGc5QXlOam51V2d4QWp3eG9LdGVvc0JqVUZ0a3hpclowUlJkbzUyemtOOHZFWkpNLzd5a3paNFZVdDMxYzFuVW9WS0wwL0xQWDA2encwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwNjUxCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zNl94NjQtc2V0dXAuZXhlCmg1VHIydldjVUJBVnk2NmVJUmtYeWNhMTNyemM4RTc5NS9wanE4TWdKR2VhNjhOdExiRFVETUo3bUViK2tyakc1bkhDK2JRcE1Ic3UxeHFYZCs2aENBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.36/AMES_BETA_DEMO_10.0.36_x64-setup.exe"
     }
   }
 }

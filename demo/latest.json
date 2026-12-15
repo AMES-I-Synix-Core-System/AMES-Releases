@@ -1,11 +1,11 @@
 {
-  "version": "10.0.37",
-  "notes": "BETA DEMO 10.00.37: the N\u00b2C phone beta code (its admin side is DEV-only).",
-  "pub_date": "2026-12-15T09:52:21Z",
+  "version": "10.0.38",
+  "notes": "BETA DEMO 10.00.38: N\u00b2C device controls (Lock, Send my PIN, Rename, Remove, Report stolen); your PIN can be 4 to 30 numbers, never 3 of the same in a row.",
+  "pub_date": "2026-12-15T21:53:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3VWVWlob3I4WDI3R2gvenIzbDRNaktBaXNKb1VzQnowbzhna2ZpbVhJYnBkTHk3WGdERjdKWVVnRVlYWlJPSytaTStRbGtWUzFBV3ByNjRDbXBTcFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI4MzQwCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zN194NjQtc2V0dXAuZXhlCnRGWTRNOU9acmR0OG00RHk1dUVUdjVuT0NTL04yL1I3UnB5RE5qVm5pVEVURWg4SVpXVmZJYWMxcVVhNmZqZG9iNVZOem9DT3dNZDBRaUhGSkFaa0JnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.37/AMES_BETA_DEMO_10.0.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2xPRmZrY3lUU1dtYWJ3US9qa3pSMnAyQTRKaDJFZW9CZGQrRFdLM1ZpL1VFME5yYmtVdUlRb3BkUFNOWDRpdXJmM241Tk1SZVdQNnNaa3FlS3BLY2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcxNTk5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC4zOF94NjQtc2V0dXAuZXhlCmhPdkZzeVBhbnhyL3U2ZHVOMXY3VFV0Tm0rcW1XVkRMbXFWRCtLN0hTYkdsT09uTWdPcGc1d1ZZNnAyejNNZlpLbG9YTGp1SkRmVEFvM2hRS0lIaEFnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.38/AMES_BETA_DEMO_10.0.38_x64-setup.exe"
     }
   }
 }

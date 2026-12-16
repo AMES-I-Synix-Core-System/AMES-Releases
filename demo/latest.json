@@ -1,11 +1,11 @@
 {
-  "version": "10.0.40",
-  "notes": "BETA DEMO 10.00.40: N\u00b2C typing meter, Secure with your AMES PIN, wallpaper, GIFs\u00b7STX\u00b7Emoji tabs; N\u00b2C also runs on its own from the Start menu.",
-  "pub_date": "2026-12-16T01:58:08Z",
+  "version": "10.0.42",
+  "notes": "BETA DEMO 10.00.42: N\u00b2C settings in panes; N\u00b2C on this computer opens already signed in (Start \u203a AMES BETA DEMO \u203a N2C).",
+  "pub_date": "2026-12-16T19:33:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2dVa1hqeXhQdGE0RHJiTnE1RlNkeVUrbFl4dmpWYm4vbE9oRFI4d2ZMbmxxRkdWSGd0VHl1WXh1cVo5ZkFhbm45MEpDL2FUS2FaTWpMZzhTS0RTU3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg2Mjg3CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40MF94NjQtc2V0dXAuZXhlCnY2bnYwZW9HTyt0TG9VM09OT1RRMHloenlLUmRMV01HMnBnd2lLVFhNdVYweFpSQXV5TVRTQ2s5K1FPNGsvemJCb29OeW45dC9Tek43Sm81d1hITURRPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.40/AMES_BETA_DEMO_10.0.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3B6Mm1VZEo0YkF3MXI3Nk1QRkpLK0dndmhkcVhsR2xnd3J5L0poQlJZOS9qeWpoZHlhc1NRQkhyM0RXQUpRYWZUcjJPM1NMUjVKTTlLV0luSzdjL0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ5NjM1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40Ml94NjQtc2V0dXAuZXhlCmExMWt2OUxkSndsVGJtRnhKcUV3ZE9UNmM0d0xSYzY3Q0VUb2VLUUJuYmptT3JjdzY0ZlB1ZUcwTVVkN3RhTTFUbUVjd1NzcGljMURLVUd1VGlnbkNBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.42/AMES_BETA_DEMO_10.0.42_x64-setup.exe"
     }
   }
 }

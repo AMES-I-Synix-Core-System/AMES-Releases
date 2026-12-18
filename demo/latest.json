@@ -1,11 +1,11 @@
 {
-  "version": "10.0.43",
-  "notes": "Share a wallpaper straight to the person in a chat; Use as my wallpaper. N\u00b2C 0.1.10 inside.",
-  "pub_date": "2026-12-16T23:18:30Z",
+  "version": "10.0.44",
+  "notes": "Every adult gets (handle)@an2c.net at G.U.I.L.D. sign-up; MY IDENTITY > EMAIL.",
+  "pub_date": "2026-12-18T18:43:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3JUdFBpZDJ4Qm5iMUJ1R0JNdFBFbWIrQXBtMVdUeDZNQVBQODZZeGFGZFZ4dmp3QjJhK0szcUtsZk4wQUFneFRJbVNBeklUb0p4VVJuWmxFNHlsaXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYzMTA5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40M194NjQtc2V0dXAuZXhlCmlzeEdpOFN2bFRWQ0pjSEpwdG5lSy9XVEh6Vnd0OFNrVUlnUXZoSDdKOG0wUEw5NzVOYWFWZjMwOXU1aHNXL0dScS91Q2JpR0NvNFgvaE9QN0tWMkRnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.43/AMES_BETA_DEMO_10.0.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU242Yzl3STZCMXlxTTJvYlAzL0pMMkYzMjBYYlpLVVJUVDhyb0NkNnJGS25DZVdrakhzOXZ3VENMUGNwZ1VjSko2M2dHVnYzWUplb0RmREpBTUVjRWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE5NDA5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40NF94NjQtc2V0dXAuZXhlCm9TK01YanJycWJvQ29XMlNyZk1xU1I5SXhNZmoyV2hoZmZZMktLOUxOdXZwR3MyOEx6U2xUcitKUE9SUnczQVBTSktOTERIQm5QRmxNQVEzRVRFRENnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.44/AMES_BETA_DEMO_10.0.44_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "10.0.44",
-  "notes": "Every adult gets (handle)@an2c.net at G.U.I.L.D. sign-up; MY IDENTITY > EMAIL.",
-  "pub_date": "2026-12-18T18:43:30Z",
+  "version": "10.0.45",
+  "notes": "EMAIL panel in My Profile; Email card in Settings; G.U.I.L.D. marble look.",
+  "pub_date": "2026-12-18T19:50:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU242Yzl3STZCMXlxTTJvYlAzL0pMMkYzMjBYYlpLVVJUVDhyb0NkNnJGS25DZVdrakhzOXZ3VENMUGNwZ1VjSko2M2dHVnYzWUplb0RmREpBTUVjRWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE5NDA5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40NF94NjQtc2V0dXAuZXhlCm9TK01YanJycWJvQ29XMlNyZk1xU1I5SXhNZmoyV2hoZmZZMktLOUxOdXZwR3MyOEx6U2xUcitKUE9SUnczQVBTSktOTERIQm5QRmxNQVEzRVRFRENnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.44/AMES_BETA_DEMO_10.0.44_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3A1Nm9iU1NpdzFiNFFVcTZoeHEvS0FrWHZNaDNXTm03RG5JN3J5Z05oL2Z3enhUVGdaYm5nTDQ3TjRsVFg1azlSSS9ndU5tRkRJQm1XWU8xM1NQcGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIzNDMwCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40NV94NjQtc2V0dXAuZXhlCnQwc3R0b2g5ZzZYb2hIU1NzMlZ4RGhYRXB3c09USjBRUm9xQmFySkgzUjhOODNTbWtsVFZVRWV3VFNPc0NCSU5PQjhNTGhtbThxODRFbFJnWXJJSEJBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.45/AMES_BETA_DEMO_10.0.45_x64-setup.exe"
     }
   }
 }

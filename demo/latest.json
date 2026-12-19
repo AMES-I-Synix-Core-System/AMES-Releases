@@ -1,11 +1,11 @@
 {
-  "version": "10.0.46",
-  "notes": "AMES Mail on real @an2c.net mail; simulation removed.",
-  "pub_date": "2026-12-19T02:08:01Z",
+  "version": "10.0.47",
+  "notes": "Mail: pick how it opens and how long it stays signed in; own mail password.",
+  "pub_date": "2026-12-19T04:41:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3FTdzRYZUdOTk9kQmtMeXRGRVZVU2VCZ2ExQ2FsUUZGSmZvRmdiZXdyTWhhKzlqRUl6QjlyTU91K3NXSHZFVkozRWVmSlg3dFFJU1VGdHJlZ0ZYclFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ2MDgxCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40Nl94NjQtc2V0dXAuZXhlCml5L3Fjc1NRTzY5Uk4vN28yMnF2dzdBOG9pQXczY0cwTzR5WkswSGtDanZ1MG1GM3V5L05kY0phVHVjK0xFV1ZFWUh5TmdBRXBWdUg1aEUwdkJlRURBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.46/AMES_BETA_DEMO_10.0.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3IvamI2RHcvSnFJSDRLTk9DV3BoSlI2Q1hpUzJuSnpKSy9ydmZwM3RFMHRGUGc2YUxFK1VJTzQxREpTRVlWdEhScnpxRVVPdk5FdFFGWitsenlGRndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU1Mjc2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40N194NjQtc2V0dXAuZXhlClQzNmxadXJXTjNsTTFzK0ZQSjhvb04wTU1kYStuNTBQTktTaklaSk81L2xnbzI3UG9veHQ3VDZMbVBNM1FDOU8xWldTL2cxZ1d3TjlSYS9CNnRHQ0F3PT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.47/AMES_BETA_DEMO_10.0.47_x64-setup.exe"
     }
   }
 }

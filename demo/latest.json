@@ -1,11 +1,11 @@
 {
-  "version": "10.0.48",
-  "notes": "Mail fixes; Save to my AMES Vault asks for the name; Vault PIN pad.",
-  "pub_date": "2026-12-19T11:11:32Z",
+  "version": "10.0.49",
+  "notes": "AMES Mail asks for your mail password right on top.",
+  "pub_date": "2026-12-20T06:28:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3RyWUszMGg0eHBqQkFnVXVlaytCU3MvMlVLQXIxeTRtV05QV0wrU3ZlQU1URkFuWExNN25jZVBVZ1ZKbkEyKzIxUk1RWEk1amZrYS9GejJCRDRpL1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc4NjkyCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40OF94NjQtc2V0dXAuZXhlCkVMRVlBc1NKZFcwSEo4aVc5RzRmMTJNbnNWSW5EdEdjTTJESHN3c05OYnk5bklmUE1TUlA1OTNYYjhCZE1SWEZpb3lIYXZkTmdZVTJaU0JnTzU2aUFnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.48/AMES_BETA_DEMO_10.0.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3ErMlR3dnJpdnFPa0h6TjNjWVNFZWx0YUE5eEVWREFuTjF1eFpWVktDQ29OZ2NEVERFRFVsMS9sNWlDdEVNaldQeGtQMG0yQ1ExaWxUU3AvVVIvUndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ4MTAwCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC40OV94NjQtc2V0dXAuZXhlCjhlRytHWDdNMFFOeTBBNkdYV1R2enNMdXI1SmJYNGFmUWRJbFg4aXhLOENqcXdhK2IweU1SWnlKTGZHTWtiYTFseGQ3a2JPTFNmTlFFbEhOTFRRK0FBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.49/AMES_BETA_DEMO_10.0.49_x64-setup.exe"
     }
   }
 }

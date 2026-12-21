@@ -1,11 +1,11 @@
 {
-  "version": "10.0.56",
-  "notes": "A G.U.I.L.D. number that was closed on the server comes off the account by itself - GET MY NUMBER NOW shows instead.",
-  "pub_date": "2026-12-21T05:42:33Z",
+  "version": "10.0.57",
+  "notes": "Small fixes.",
+  "pub_date": "2026-12-21T07:39:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2hnMnJKeDJESkVvcDJmVFN3QlFPRlBhSFl4bExXc1hSUUJSSURMTG9GOERoRXdpMEJmek5USVliMlRqYVBoSEZub1JKK3FzSlFLMGJLVWp3Z3ZyTUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMxNzUzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41Nl94NjQtc2V0dXAuZXhlCmZ4M01rSXljdWlvLy8vT1RtNnhCekNqNHd5NHdyRTdJdXQ5cU1neC9LckJyMWFoOGNEMGtjL1FwSnVUL0t6bncwc1ovUHJuZ0RieHlPSjRaRTJGeEF3PT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.56/AMES_BETA_DEMO_10.0.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3NCRmhiV0l2RVRKSENQRlgzZVEvUkF0UmxoaVpwSTgvbTAvUjcvWnYyMkd6MW85dFBvVjZhZkVHVHdOcnc4cWs4OVhNai9FbXU1RDlXMmEzajNhY2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM4Nzk1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41N194NjQtc2V0dXAuZXhlCmo1bXR3azh5YWkrUGZGZGNzVkY4UXQ2WUs2T25UdDhPTkNxbFhIS3dkSnhtMUoyQ2dGb0NsQW5Wazh0TG9vMW9Rd0t0YjE4Q0VwMVZXMDhkbHlUaUFBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.57/AMES_BETA_DEMO_10.0.57_x64-setup.exe"
     }
   }
 }

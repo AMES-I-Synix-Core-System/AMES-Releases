@@ -1,11 +1,11 @@
 {
-  "version": "10.0.54",
-  "notes": "ZAP SETUP holds still now (no more jumping) and fits on the screen.",
-  "pub_date": "2026-12-21T03:52:28Z",
+  "version": "10.0.55",
+  "notes": "One password: G.U.I.L.D. uses your AMES password. A mistyped G.U.I.L.D. number is caught. NOT MY NUMBER moves a number to the person it belongs to. ZAP fits the screen.",
+  "pub_date": "2026-12-21T05:18:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2xGcVVtcnZ4aFVIVStYcXBWTW1xaXVPd0VGbmowK0F2M0QzQVJvNC8xN0VDZDZZMWpLcXhnbHVkZlNqSm55blI5UTVqZktZSHBDcFpCSGxkK1dRd3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI1MTQ4CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41NF94NjQtc2V0dXAuZXhlCkF5cDJObHhKOHVoS3NocU50V1Fwc3RwQyt5S3VQdisrKzZrNGszSUNwMlNPbjBPQ1JOSmwzczJBREQ5Zkx2bFJ1ZHlmVDFPeEdNQkZOUDl5eHZzOEJBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.54/AMES_BETA_DEMO_10.0.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2xNT01LRkNadVhaSEdGQjdNTzBSRTc2czNvbHhxdzgvVkNlRnoyaFBlQTFtZGorOWVjWEJPMDZSbmMxMzdzK3hNRmdKQzlqcHhROG5ZNnZ4OVU4WkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMwMzM4CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41NV94NjQtc2V0dXAuZXhlClR2TkNKRkVzV3RFaGZqK0pSMWx1NHQzMWJxb3pvTENqZ3c3T1V2RjNoY2JnM0hzbTdJWjB5RXhXMENyK2M3ZHUybmU2MkxDWFl0eGpkelBOa3kxUUR3PT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.55/AMES_BETA_DEMO_10.0.55_x64-setup.exe"
     }
   }
 }

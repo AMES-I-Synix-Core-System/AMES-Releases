@@ -42,10 +42,10 @@ if [ "${1:-}" = release ]; then
   restic -r /srv/backups/$2/repo tag --remove protected "$3" -q && rec "RELEASE" "$2 snapshot $3" "golden copy released by a person"; echo "released"; exit 0
 fi
 WANT="$*"
-while read -r s ip; do
+while read -r s ip <&3; do
   [ -z "$WANT" ] || echo " $WANT " | grep -q " $s " || continue
   R=/srv/backups/$s/repo; TMP=$(mktemp -d)
-  if ssh -i /root/.ssh/msh_vault_pull -o BatchMode=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20 root@$ip > "$TMP/$s.tar" 2>"$TMP/err" && [ -s "$TMP/$s.tar" ]; then
+  if ssh -n -i /root/.ssh/msh_vault_pull -o BatchMode=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20 root@$ip > "$TMP/$s.tar" 2>"$TMP/err" && [ -s "$TMP/$s.tar" ]; then
     H=$(tar -xOf "$TMP/$s.tar" var/backups/msh-export/HEALTH.txt 2>/dev/null | grep '^HEALTH' | awk '{print $2}'); [ -n "$H" ] || H=UNKNOWN
     TAG=healthy; [ "$H" = GREEN ] || TAG=unhealthy
     if restic -r "$R" backup -q --tag "$TAG" --host "$s" --stdin --stdin-filename "$s.tar" < "$TMP/$s.tar"; then
@@ -66,7 +66,7 @@ while read -r s ip; do
     echo "   $s: NOT REACHED - $(head -c 200 "$TMP/err")"
   fi
   rm -rf "$TMP"
-done < /etc/msh-vault/servers
+done 3< /etc/msh-vault/servers
 EOF
 chmod 700 /usr/local/sbin/msh-backup
 

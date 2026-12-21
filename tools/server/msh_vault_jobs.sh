@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # MSH VAULT backup jobs (2026-12-21) - run once as root on MSH VAULT after msh_vault_setup.sh.
-# Every night at 03:17 (Eastern): for each server - pull its export (health check first, databases dumped), store it encrypted
+# Every day at 04:20 (Eastern): for each server - pull its export (health check first, databases dumped), store it encrypted
 # (only changes are kept), tag it healthy / UNHEALTHY, keep 3 daily + 6 weekly (an unhealthy one never pushes out a good one;
 # PROTECTED copies are never touched), then a restore test, then a signed record line. Status for the Server Console:
 # /srv/backups/STATUS.json (A3 can read it).
@@ -80,16 +80,16 @@ ExecStart=/usr/local/sbin/msh-backup
 EOF
 cat > /etc/systemd/system/msh-backup.timer <<'EOF'
 [Unit]
-Description=MSH VAULT nightly backups at 03:17
+Description=MSH VAULT daily backups at 04:20 Eastern
 [Timer]
-OnCalendar=*-*-* 03:17:00
+OnCalendar=*-*-* 04:20:00
 Persistent=true
 [Install]
 WantedBy=timers.target
 EOF
 systemctl daemon-reload
 systemctl enable --now msh-backup.timer >/dev/null 2>&1
-echo "   nightly at 03:17 Eastern: $(systemctl is-active msh-backup.timer)"
+echo "   daily at 04:20 Eastern: $(systemctl is-active msh-backup.timer)"
 echo "== First backups now"
 /usr/local/sbin/msh-backup
 echo "DONE - MSH VAULT backups running. Tell Claude 'done'."

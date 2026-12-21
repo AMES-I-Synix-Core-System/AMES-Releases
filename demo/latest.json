@@ -1,11 +1,11 @@
 {
-  "version": "10.0.51",
-  "notes": "Each person has their own AMES Chat, G.U.I.L.D. number and theme. People you add keep their own password. N2C Settings shows every pane.",
-  "pub_date": "2026-12-21T01:45:33Z",
+  "version": "10.0.52",
+  "notes": "ZAP SETUP on the Nav Bar: everything for you in one place. Passwords can be changed again. Your AMES Vault is your own.",
+  "pub_date": "2026-12-21T02:26:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU29HSHMxSUJjY1JSeEozZkFUbGplUUNaajN0VTVDMUg2Y3k3YU84ZUdzblNXd3JMLzRCQ0M3djZ0bVN6Vjc1QWRERWVZelZPaDk0M2FycTRwWnFxdVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODE3NTMzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41MV94NjQtc2V0dXAuZXhlCmlKck1qMGJSTjVmejdSQVp2TGtTZXFpN0JpakJJaVQ5My8yeVpxMGhyYXB5K1A1NmxuK1h2dnNXN3N6VXpSYnNwcFV4N1h4UE85SVZ2c2FUNzYwUUFBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.51/AMES_BETA_DEMO_10.0.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2loT0JJSWtLd2xKRUpHV3BaM3c2N0x1bFFGa0NxQ3pmUkNRVTNTaXY3dXl0WEdQUmhBTkoxTGRSVFZWcnQxMXlqandvQkpLZjNnb0J6K0laOGpXZGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODE5OTkzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41Ml94NjQtc2V0dXAuZXhlCk5KZUo5S2FzQnVCcStRakV2anlBUTJMUFMyZXlCQ3ZKSWxUbUwxU1NrY20wdDFWbFZJbXE0VTQ0allKVTRpZHpTSzh5dm1HWVYvYXdZZDJZMjA2dkJBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.52/AMES_BETA_DEMO_10.0.52_x64-setup.exe"
     }
   }
 }

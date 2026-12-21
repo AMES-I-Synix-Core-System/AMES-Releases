@@ -1,11 +1,11 @@
 {
-  "version": "10.0.50",
-  "notes": "Up to 4 more people on this AMES with Add a person; old demo user removed.",
-  "pub_date": "2026-12-21T00:23:36Z",
+  "version": "10.0.51",
+  "notes": "Each person has their own AMES Chat, G.U.I.L.D. number and theme. People you add keep their own password. N2C Settings shows every pane.",
+  "pub_date": "2026-12-21T01:45:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3NtTzVXTlpZb1FXZVh0Q1RqYjU1NkljUHVrYzl1ZU4vTDg4Wm16eHpLL3JNYW1JZW0vZ2NUaS9raWx5ek9HMjRIUFVwL0NOWkZNc0MwWHQrVXRxSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEyNjE1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41MF94NjQtc2V0dXAuZXhlCmwrd3BlemhJSWgyQnhyOXZyaVZwdm9WYnROOWpXakVaRkdBUWN3NkN5ZEY4eVovOG9sQ2ZuaGxaQmYwMUtocjNIM1ZyNHVuUUhxT2xWYStXWjlaSkFRPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.50/AMES_BETA_DEMO_10.0.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU29HSHMxSUJjY1JSeEozZkFUbGplUUNaajN0VTVDMUg2Y3k3YU84ZUdzblNXd3JMLzRCQ0M3djZ0bVN6Vjc1QWRERWVZelZPaDk0M2FycTRwWnFxdVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODE3NTMzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41MV94NjQtc2V0dXAuZXhlCmlKck1qMGJSTjVmejdSQVp2TGtTZXFpN0JpakJJaVQ5My8yeVpxMGhyYXB5K1A1NmxuK1h2dnNXN3N6VXpSYnNwcFV4N1h4UE85SVZ2c2FUNzYwUUFBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.51/AMES_BETA_DEMO_10.0.51_x64-setup.exe"
     }
   }
 }

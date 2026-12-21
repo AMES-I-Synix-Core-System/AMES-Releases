@@ -1,11 +1,11 @@
 {
-  "version": "10.0.58",
-  "notes": "10.0.58: SEMA goes back one step on more screens (G.U.I.L.D., TESN, AMES Storage, AI Personality, Storage Maintenance). Standard in My uses. Acknowledgments, Change History and Releases pages. B-COS Guide in a window.",
-  "pub_date": "2026-12-21T17:10:10Z",
+  "version": "10.0.59",
+  "notes": "10.0.59: small fixes - SEMA on the TESN screen goes back to where you came from.",
+  "pub_date": "2026-12-21T17:48:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3Z1MkswQ2VIMzY0SWFxbGlIc3pmM1hWamZodDNTdnZxRlVyTXlxWkRtaERZTEFESm1OUytmcWxwV0lDTzZvTUlWU2VyWVhrNmhYMU04Y2xGRFdQZFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODczMDA5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41OF94NjQtc2V0dXAuZXhlCjhjZVpIVFRFVFhIUWFVMVcwV09MRGlnRmFyWUZUdklUVXVIWDNQVXc0MThUa3RyTWhWSmI2VHdtbGRKNkZaWXVZckZmWHRZcVl6VVBEbjdMQXhEOURBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.58/AMES_BETA_DEMO_10.0.58_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU29wUng5RHQ3U1NtMHpYOSt0aFh4bnZsTTR5OWNTQmdMTk5UNWh3OXFwRjRiZ1ZQZi80Nysya0ltM0ZqS2hKeFlUNDJ2N0orVzAwVVVYWW9kR2lWbUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1MzIzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41OV94NjQtc2V0dXAuZXhlCjRWYit4Qk1sdHpNZzhKL1RsLzlJZ1VUODRkV2crNzBBY0xWNXlITDZVUjU5bCtmaW91UFlMU3RrN0RtbUxNVUdLRXNEWjJDMnVnN0U0eXBNU3Rtd0RnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.59/AMES_BETA_DEMO_10.0.59_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "10.0.59",
-  "notes": "10.0.59: small fixes - SEMA on the TESN screen goes back to where you came from.",
-  "pub_date": "2026-12-21T17:48:43Z",
+  "version": "10.0.61",
+  "notes": "10.0.61: Global Sync now checks everything - AMES updates (INSTALL NOW when one is waiting), security policy, N2C chat, mail and your clock.",
+  "pub_date": "2026-12-21T20:12:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU29wUng5RHQ3U1NtMHpYOSt0aFh4bnZsTTR5OWNTQmdMTk5UNWh3OXFwRjRiZ1ZQZi80Nysya0ltM0ZqS2hKeFlUNDJ2N0orVzAwVVVYWW9kR2lWbUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1MzIzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC41OV94NjQtc2V0dXAuZXhlCjRWYit4Qk1sdHpNZzhKL1RsLzlJZ1VUODRkV2crNzBBY0xWNXlITDZVUjU5bCtmaW91UFlMU3RrN0RtbUxNVUdLRXNEWjJDMnVnN0U0eXBNU3Rtd0RnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.59/AMES_BETA_DEMO_10.0.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2lVMURIbWhPblhRZEZvNERKZzZpL205bUNsQVBYV1VmODliMDBoYWErL0dUTFBzd1hPdjBlWklZY2sxUmVqckMrbm02aUtiNTJpa2RNVW5wdVhaVkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODgzOTM0CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC42MV94NjQtc2V0dXAuZXhlCmFBNmdySllKMXB1VmNNVzg2NDUxVlh6MjhxWmNOelhvSDZhNitJSXM4ejJSdVEweXRjdk1oN0xublVDbE9pMFNSRXJZTkpzeEZGYzdLL3lxZk45WEJBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.61/AMES_BETA_DEMO_10.0.61_x64-setup.exe"
     }
   }
 }

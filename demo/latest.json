@@ -1,11 +1,11 @@
 {
-  "version": "10.0.63",
-  "notes": "10.0.63: small fixes.",
-  "pub_date": "2026-12-22T07:42:28Z",
+  "version": "10.0.64",
+  "notes": "10.0.64: small fixes.",
+  "pub_date": "2026-12-22T08:06:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3VsTGRaNEttVmQ2cmhIYkdHd2Z6R2pFYVpwQmV6T3VSaUY5eHZFdEVCTS9WTGcwckhSb01heklFSzZEQWI3T3BWU1V1YTNTZWJrRDA4YUQ5eHZTZVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI1MzQ4CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC42M194NjQtc2V0dXAuZXhlCno4RGxZWWcwQ3NKUmp5RDYydVlaMXFJbGFMcEpFcWgyQ1FsTW9WemErUjFJNnVGU2ZIcC9NbXZIMGlNajF0M3l5bFdMTUwvaXh5QktFOEZMbEovUkN3PT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.63/AMES_BETA_DEMO_10.0.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2lmcDJ4VzRCODE3VVFJSmxZZTJPdVU3WVVGUEJjUDBQaE5nTzR5WlFQVnJWV3hTUjJFblNlaDU1dXMyaGo4YWoxVCtnR3dJTU1aVUFHK0tuNVpWWWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI2ODE0CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC42NF94NjQtc2V0dXAuZXhlCkhITS9KdXJHK3VudkF3WWc4WDRneldLbUpKSzUxejBlWmk4RzhOM2NsY1IwL0FRVDdFMWgzcFJ1bitKQ1NsYWw1Y01IcmwzYlhLZ2xVYzd4Ny9PN0NnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.64/AMES_BETA_DEMO_10.0.64_x64-setup.exe"
     }
   }
 }

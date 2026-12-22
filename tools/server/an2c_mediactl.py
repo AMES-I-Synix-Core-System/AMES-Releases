@@ -10,9 +10,10 @@ One JSON request on stdin, one JSON answer on stdout.
   set   {file, name?, rating?, flag?, note?}   rating above R moves it behind the 18+ wall; R or under moves it back out
   move  {file, to}                       to = area/kind/section/group (a new group name makes the folder)
   log   {n}                              the last changes
+  put   {path, name, part, parts, upid, data, rating?}   upload (1 MB parts); checked by content, size-capped, photo data stripped
 Nothing is ever deleted. Every change is written to _admin/log.jsonl (kept for ever).
 """
-import base64, fcntl, json, os, re, sys, time
+import base64, fcntl, hashlib, json, os, re, sys, time
 
 M = os.environ.get('AN2C_MEDIA_ROOT', '/srv/an2c-media')
 ADM = os.path.join(M, '_admin'); META = os.path.join(ADM, 'meta.json'); LOG = os.path.join(ADM, 'log.jsonl')
@@ -22,6 +23,9 @@ SEG = re.compile(r'^[a-z0-9][a-z0-9_-]{0,60}$'); FN = re.compile(r'^[A-Za-z0-9][
 MIME = {'.webp': 'image/webp', '.png': 'image/png', '.gif': 'image/gif', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
         '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg', '.wav': 'audio/wav'}
 THUMB_MAX = 160000
+IMG_KINDS = ('emojis', 'gifs', 'stx', 'wallpapers'); SND_KINDS = ('ringtones', 'notifications')
+CAP = {'emojis': 256 * 1024, 'gifs': 8 << 20, 'stx': 1 << 20, 'wallpapers': 10 << 20, 'ringtones': 2 << 20, 'notifications': 512 * 1024}
+UP = os.path.join(ADM, 'up')
 os.umask(0o002)
 
 
@@ -112,7 +116,7 @@ def op_tree(req):
         for kind in KINDS:
             for sec in SECS:
                 base = os.path.join(M, area, kind, sec)
-                if not os.path.isdir(base): continue
+                os.makedirs(base, exist_ok=True)   # every kind, SFW and 18+, always there
                 loose = len(files_in(base)); groups = []
                 for g in sorted(os.listdir(base)):
                     if SEG.match(g) and os.path.isdir(os.path.join(base, g)): groups.append({'group': g, 'count': len(files_in(os.path.join(base, g)))})
@@ -219,6 +223,85 @@ def op_move(req):
     out({'ok': True, 'file': '/'.join(new)})
 
 
+def sniff(b):
+    if b[:6] in (b'GIF87a', b'GIF89a'): return '.gif'
+    if b[:8] == b'\x89PNG\r\n\x1a\n': return '.png'
+    if b[:3] == b'\xff\xd8\xff': return '.jpg'
+    if b[:4] == b'RIFF' and b[8:12] == b'WEBP': return '.webp'
+    if b[:4] == b'RIFF' and b[8:12] == b'WAVE': return '.wav'
+    if b[:4] == b'OggS': return '.ogg'
+    if b[:3] == b'ID3' or (len(b) > 1 and b[0] == 0xff and (b[1] & 0xe0) == 0xe0): return '.mp3'
+    return ''
+
+
+def strip_meta(b, ext):
+    """Location / camera data out: JPEG APP1-APP15 + COM, PNG text/eXIf/tIME chunks, WebP EXIF/XMP chunks."""
+    try:
+        if ext == '.jpg':
+            out = bytearray(b[:2]); i = 2
+            while i + 4 <= len(b) and b[i] == 0xff:
+                mk = b[i + 1]
+                if mk == 0xda: out += b[i:]; return bytes(out)
+                if mk in (0xd8, 0x01) or 0xd0 <= mk <= 0xd7: out += b[i:i + 2]; i += 2; continue
+                ln = int.from_bytes(b[i + 2:i + 4], 'big')
+                if not (0xe1 <= mk <= 0xef or mk == 0xfe): out += b[i:i + 2 + ln]
+                i += 2 + ln
+            return b
+        if ext == '.png':
+            out = bytearray(b[:8]); i = 8
+            while i + 8 <= len(b):
+                ln = int.from_bytes(b[i:i + 4], 'big'); typ = b[i + 4:i + 8]; end = i + 12 + ln
+                if typ not in (b'tEXt', b'iTXt', b'zTXt', b'eXIf', b'tIME'): out += b[i:end]
+                i = end
+                if typ == b'IEND': break
+            return bytes(out)
+        if ext == '.webp' and b[12:16] == b'VP8X':
+            out = bytearray(b[12:]); body = bytearray(); i = 0
+            while i + 8 <= len(out):
+                typ = bytes(out[i:i + 4]); ln = int.from_bytes(out[i + 4:i + 8], 'little'); end = i + 8 + ln + (ln & 1)
+                if typ not in (b'EXIF', b'XMP '): body += out[i:end]
+                i = end
+            if body[:4] == b'VP8X': body[8] = body[8] & ~0x0c   # flags: no EXIF / XMP
+            return b'RIFF' + (len(body) + 4).to_bytes(4, 'little') + b'WEBP' + bytes(body)
+    except Exception:
+        pass
+    return b
+
+
+def op_put(req):
+    a = split_dir(req.get('path')); kind = a[1]
+    upid = str(req.get('upid') or '')
+    if not re.match(r'^[a-f0-9]{16,40}$', upid): bad('bad_upload')
+    part = int(req.get('part') or 0); parts = int(req.get('parts') or 0)
+    if not 1 <= part <= parts <= 12: bad('bad_upload')
+    os.makedirs(UP, exist_ok=True); tmp = os.path.join(UP, upid)
+    have = os.path.getsize(tmp) if os.path.exists(tmp) else 0
+    if part == 1 and have: os.remove(tmp); have = 0
+    try: chunk = base64.b64decode(str(req.get('data') or ''), validate=True)
+    except Exception: bad('bad_upload')
+    if have + len(chunk) > CAP[kind]: os.path.exists(tmp) and os.remove(tmp); bad('too_big', cap=CAP[kind])
+    with open(tmp, 'ab') as f: f.write(chunk)
+    if part < parts: out({'ok': True, 'part': part})
+    with open(tmp, 'rb') as f: data = f.read()
+    os.remove(tmp)
+    ext = sniff(data)
+    if not ext or (kind in IMG_KINDS) != (ext in ('.gif', '.png', '.jpg', '.webp')): bad('bad_type', why='Pictures: GIF, PNG, JPG, WebP. Sounds: MP3, OGG, WAV.')
+    data = strip_meta(data, ext)
+    r = str(req.get('rating') or '').upper(); ri = RATINGS.index(r) if r in RATINGS else None
+    if ri is not None and ri > WALL and a[0] == 'sfw': a = ['nsfw'] + a[1:]
+    stem = re.sub(r'[^a-z0-9]+', '-', os.path.splitext(str(req.get('name') or 'item'))[0].lower()).strip('-')[:60] or 'item'
+    d = os.path.join(M, *a); os.makedirs(d, exist_ok=True); fn = stem + ext; n = 2
+    while os.path.exists(os.path.join(d, fn)): fn = '%s-%d%s' % (stem, n, ext); n += 1
+    with open(os.path.join(d, fn), 'wb') as f: f.write(data)
+    meta = jread(META, {}); iid = os.path.splitext(fn)[0]
+    nice = re.sub(r'\s+', ' ', os.path.splitext(str(req.get('name') or fn))[0].replace('_', ' ').replace('-', ' ')).strip()[:120]
+    meta[iid] = {'name': nice or iid, 'file': '/'.join(a + [fn]), 'at': time.strftime('%Y-%m-%d %H:%M:%S'), 'sha256': hashlib.sha256(data).hexdigest()}
+    if r in RATINGS: meta[iid]['rating'] = r
+    jwrite(META, meta)
+    log('put', '/'.join(a + [fn]), None, {'size': len(data), 'rating': r or None})
+    out({'ok': True, 'item': thumb(item_of(a + [fn], meta, {}))})
+
+
 def op_log(req):
     n = max(1, min(int(req.get('n') or 50), 500))
     try:
@@ -228,14 +311,14 @@ def op_log(req):
 
 
 def main():
-    try: req = json.loads(sys.stdin.read(65536) or '{}')
+    try: req = json.loads(sys.stdin.read(2200000) or '{}')
     except ValueError: bad('bad_json')
     if not isinstance(req, dict): bad('bad_json')
     os.makedirs(ADM, exist_ok=True)
-    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log}.get(op)
+    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log, 'put': op_put}.get(op)
     if not fn: bad('bad_op')
     with open(os.path.join(ADM, 'lock'), 'a') as lk:
-        fcntl.flock(lk, fcntl.LOCK_EX if op in ('set', 'move') else fcntl.LOCK_SH)
+        fcntl.flock(lk, fcntl.LOCK_EX if op in ('set', 'move', 'put') else fcntl.LOCK_SH)
         fn(req)
 
 

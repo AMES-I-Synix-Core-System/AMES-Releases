@@ -10,6 +10,8 @@ One JSON request on stdin, one JSON answer on stdout.
   set   {file, name?, rating?, flag?, note?}   rating above R moves it behind the 18+ wall; R or under moves it back out
   move  {file, to}                       to = area/kind/section/group (a new group name makes the folder)
   log   {n}                              the last changes
+  HOLDING (2026-12-22): path 'hold' / 'hold/rejected' - staff-only waiting room, never live. move hold -> a live folder = goes live
+    (needs a name and a rating; the rating decides SFW / 18+). move a live item -> 'hold' pulls it back.
   put   {path, name, part, parts, upid, data, rating?}   upload (1 MB parts); checked by content, size-capped, photo data stripped
 Nothing is ever deleted. Every change is written to _admin/log.jsonl (kept for ever).
 """
@@ -26,6 +28,112 @@ THUMB_MAX = 160000
 IMG_KINDS = ('emojis', 'gifs', 'stx', 'wallpapers'); SND_KINDS = ('ringtones', 'notifications')
 CAP = {'emojis': 256 * 1024, 'gifs': 8 << 20, 'stx': 1 << 20, 'wallpapers': 10 << 20, 'ringtones': 2 << 20, 'notifications': 512 * 1024}
 UP = os.path.join(ADM, 'up')
+HOLD = os.path.join(M, '_holding'); HOLD_DIRS = {'hold': HOLD, 'hold/rejected': os.path.join(HOLD, 'rejected')}
+HOLD_CAP = 10 << 20
+
+
+def is_hold_dir(p): return str(p or '').strip('/') in HOLD_DIRS
+
+
+def hold_file(p):
+    p = str(p or '').strip('/'); d, _, n = p.rpartition('/')
+    if d in HOLD_DIRS and FN.match(n) and os.path.splitext(n)[1].lower() in MIME: return d, n
+    return None
+
+
+def hold_rec(d, n, meta):
+    full = os.path.join(HOLD_DIRS[d], n); stem = os.path.splitext(n)[0]; m = meta.get(stem, {})
+    try: size = os.path.getsize(full)
+    except OSError: size = 0
+    return {'file': d + '/' + n, 'id': stem, 'name': m.get('name', ''), 'keywords': '', 'group': m.get('group', ''), 'size': size,
+            'rating': m.get('rating', ''), 'flag': bool(m.get('flag')), 'note': m.get('note', ''), 'kind': m.get('kind', ''),
+            'ext': os.path.splitext(n)[1].lower(), 'hold': True, '_full': full}
+
+
+def hold_thumb(rec):
+    full = rec.pop('_full')
+    if rec['size'] and rec['size'] <= THUMB_MAX and MIME.get(rec['ext'], '').startswith('image/'):
+        with open(full, 'rb') as f: rec['thumb'] = 'data:' + MIME[rec['ext']] + ';base64,' + base64.b64encode(f.read()).decode()
+    return rec
+
+
+def uniq(d, fn):
+    stem, ext = os.path.splitext(fn); n = 2
+    while os.path.exists(os.path.join(d, fn)): fn = '%s-%d%s' % (stem, n, ext); n += 1
+    return fn
+
+
+def hold_list(req):
+    d = str(req.get('path')).strip('/'); q = str(req.get('q') or '').strip().lower()[:80]
+    per = max(1, min(int(req.get('per') or 120), 300)); page = max(0, int(req.get('page') or 0))
+    os.makedirs(HOLD_DIRS[d], exist_ok=True); meta = jread(META, {})
+    recs = [hold_rec(d, n, meta) for n in files_in(HOLD_DIRS[d])]
+    if req.get('flagged'): recs = [r for r in recs if r['flag']]
+    if q: recs = [r for r in recs if q in (r['name'] + ' ' + r['note'] + ' ' + r['id']).lower()]
+    total = len(recs); recs = [hold_thumb(r) for r in recs[page * per:(page + 1) * per]]
+    for r in recs: r.pop('_full', None)
+    out({'ok': True, 'path': d, 'total': total, 'page': page, 'per': per, 'items': recs})
+
+
+def hold_set(req, d, n):
+    meta = jread(META, {}); stem = os.path.splitext(n)[0]; m = dict(meta.get(stem, {})); before = dict(m)
+    if 'name' in req:
+        v = re.sub(r'\s+', ' ', str(req.get('name') or '')).strip()[:120]
+        if v: m['name'] = v
+    if 'note' in req: m['note'] = str(req.get('note') or '').strip()[:300]
+    if 'flag' in req: m['flag'] = bool(req.get('flag'))
+    if 'rating' in req:
+        r = str(req.get('rating') or '').upper().strip()
+        if r and r not in RATINGS: bad('bad_rating')
+        if r: m['rating'] = r
+    if 'kind' in req:
+        k = str(req.get('kind') or '')
+        if k and k not in KINDS: bad('bad_kind')
+        m['kind'] = k
+    if 'group' in req:
+        g = re.sub(r'[^a-z0-9-]+', '-', str(req.get('group') or '').lower()).strip('-')[:60]
+        m['group'] = g
+    m['file'] = d + '/' + n; meta[stem] = m; jwrite(META, meta)
+    log('hold-set', d + '/' + n, {k: before.get(k) for k in ('name', 'rating', 'kind', 'group')}, {k: m.get(k) for k in ('name', 'rating', 'kind', 'group')})
+    r = hold_thumb(hold_rec(d, n, meta)); out({'ok': True, 'item': r, 'moved': False})
+
+
+def go_live(d, n, dest):
+    meta = jread(META, {}); stem = os.path.splitext(n)[0]; m = dict(meta.get(stem, {}))
+    miss = [w for w, k in (('a name', 'name'), ('a rating', 'rating')) if not m.get(k)]
+    if miss: bad('needs_tags', why='Give it ' + ' and '.join(miss) + ' first - it stays in HOLDING.')
+    ri = RATINGS.index(m['rating']); area, kind = dest[0], dest[1]
+    if area == 'sfw' and ri > WALL: bad('above_r', why='Rated ' + m['rating'] + ' - it can only go to NSFW (18+).')
+    if area == 'nsfw' and ri <= WALL: bad('below_r', why='Rated ' + m['rating'] + ' - it goes to SFW, not 18+.')
+    ext = os.path.splitext(n)[1].lower()
+    if (kind in IMG_KINDS) != (ext in ('.gif', '.png', '.jpg', '.jpeg', '.webp')): bad('bad_type', why='A picture goes to Emoji / GIF / STX / Wallpaper; a sound to Audio.')
+    src = os.path.join(HOLD_DIRS[d], n)
+    if os.path.getsize(src) > CAP[kind]: bad('too_big', cap=CAP[kind])
+    dd = os.path.join(M, *dest); os.makedirs(dd, exist_ok=True); fn = uniq(dd, n)
+    os.rename(src, os.path.join(dd, fn))
+    m['file'] = '/'.join(dest + [fn]); m['kind'] = kind; m['live_at'] = time.strftime('%Y-%m-%d %H:%M:%S')
+    meta.pop(stem, None); meta[os.path.splitext(fn)[0]] = m; jwrite(META, meta)
+    log('live', d + '/' + n, None, m['file'])
+    out({'ok': True, 'file': m['file']})
+
+
+def pull_back(a, dest_d):
+    src = os.path.join(M, *a); n = a[-1]
+    if not os.path.isfile(src): bad('not_found')
+    ix = load_idx(a[0], a[1], a[2]); rel = '/'.join(a[3:]); it = None
+    if ix:
+        for x in ix['items']:
+            if x.get('file') == rel: it = x; break
+    meta = jread(META, {}); rec = item_of(a, meta, {})
+    os.makedirs(HOLD_DIRS[dest_d], exist_ok=True); fn = uniq(HOLD_DIRS[dest_d], n)
+    os.rename(src, os.path.join(HOLD_DIRS[dest_d], fn))
+    if it is not None:
+        ix['items'] = [x for x in ix['items'] if x is not it]; ix['count'] = len(ix['items']); jwrite(idx_path(a[0], a[1], a[2]), ix)
+    m = dict(meta.pop(rec['id'], {})); m.setdefault('name', rec['name']); m['kind'] = a[1]; m['group'] = a[3] if len(a) == 5 else ''
+    if rec['rating']: m['rating'] = rec['rating']
+    m['file'] = dest_d + '/' + fn; meta[os.path.splitext(fn)[0]] = m; jwrite(META, meta)
+    log('pull-back', '/'.join(a), None, m['file'])
+    out({'ok': True, 'file': m['file']})
 os.umask(0o002)
 
 
@@ -122,10 +230,13 @@ def op_tree(req):
                     if SEG.match(g) and os.path.isdir(os.path.join(base, g)): groups.append({'group': g, 'count': len(files_in(os.path.join(base, g)))})
                 nodes.append({'path': area + '/' + kind + '/' + sec, 'loose': loose, 'groups': groups, 'count': loose + sum(x['count'] for x in groups)})
     meta = jread(META, {}); flagged = sum(1 for v in meta.values() if v.get('flag'))
-    out({'ok': True, 'nodes': nodes, 'ratings': RATINGS, 'wall': 'R', 'flagged': flagged})
+    for d in HOLD_DIRS.values(): os.makedirs(d, exist_ok=True)
+    hold = {'count': len(files_in(HOLD)), 'rejected': len(files_in(HOLD_DIRS['hold/rejected']))}
+    out({'ok': True, 'hold': hold, 'nodes': nodes, 'ratings': RATINGS, 'wall': 'R', 'flagged': flagged})
 
 
 def op_list(req):
+    if is_hold_dir(req.get('path')): return hold_list(req)
     a = split_dir(req.get('path')); d = os.path.join(M, *a)
     q = str(req.get('q') or '').strip().lower()[:80]; flagged = bool(req.get('flagged'))
     per = max(1, min(int(req.get('per') or 120), 300)); page = max(0, int(req.get('page') or 0))
@@ -145,7 +256,8 @@ def op_list(req):
 
 
 def op_get(req):
-    a = split_file(req.get('file')); p = os.path.join(M, *a)
+    hf = hold_file(req.get('file'))
+    a = [hf[0], hf[1]] if hf else split_file(req.get('file')); p = os.path.join(HOLD_DIRS[hf[0]], hf[1]) if hf else os.path.join(M, *a)
     if not os.path.isfile(p): bad('not_found')
     if os.path.getsize(p) > 20 * 1024 * 1024: bad('too_big')
     with open(p, 'rb') as f: data = f.read()
@@ -184,6 +296,8 @@ def relocate(a, dest, meta, rating_idx):
 
 
 def op_set(req):
+    hf = hold_file(req.get('file'))
+    if hf: return hold_set(req, *hf)
     a = split_file(req.get('file')); p = os.path.join(M, *a)
     if not os.path.isfile(p): bad('not_found')
     meta = jread(META, {}); rec = item_of(a, meta, {}); m = dict(meta.get(rec['id'], {})); before = dict(m)
@@ -213,6 +327,15 @@ def op_set(req):
 
 
 def op_move(req):
+    hf = hold_file(req.get('file')); to = str(req.get('to') or '').strip('/')
+    if hf:
+        if not os.path.isfile(os.path.join(HOLD_DIRS[hf[0]], hf[1])): bad('not_found')
+        if to in HOLD_DIRS:   # holding <-> rejected
+            fn = uniq(HOLD_DIRS[to], hf[1]); os.makedirs(HOLD_DIRS[to], exist_ok=True); os.rename(os.path.join(HOLD_DIRS[hf[0]], hf[1]), os.path.join(HOLD_DIRS[to], fn))
+            meta = jread(META, {}); st = os.path.splitext(hf[1])[0]; m = meta.pop(st, {}); m['file'] = to + '/' + fn; meta[os.path.splitext(fn)[0]] = m; jwrite(META, meta)
+            log('move', hf[0] + '/' + hf[1], None, to + '/' + fn); out({'ok': True, 'file': to + '/' + fn})
+        return go_live(hf[0], hf[1], split_dir(to))
+    if to in HOLD_DIRS: return pull_back(split_file(req.get('file')), to)
     a = split_file(req.get('file')); dest = split_dir(req.get('to'))
     if not os.path.isfile(os.path.join(M, *a)): bad('not_found')
     meta = jread(META, {}); rec = item_of(a, meta, {})
@@ -269,7 +392,8 @@ def strip_meta(b, ext):
 
 
 def op_put(req):
-    a = split_dir(req.get('path')); kind = a[1]
+    hold = is_hold_dir(req.get('path'))
+    a = [str(req.get('path')).strip('/')] if hold else split_dir(req.get('path')); kind = None if hold else a[1]
     upid = str(req.get('upid') or '')
     if not re.match(r'^[a-f0-9]{16,40}$', upid): bad('bad_upload')
     part = int(req.get('part') or 0); parts = int(req.get('parts') or 0)
@@ -279,18 +403,19 @@ def op_put(req):
     if part == 1 and have: os.remove(tmp); have = 0
     try: chunk = base64.b64decode(str(req.get('data') or ''), validate=True)
     except Exception: bad('bad_upload')
-    if have + len(chunk) > CAP[kind]: os.path.exists(tmp) and os.remove(tmp); bad('too_big', cap=CAP[kind])
+    cap = HOLD_CAP if hold else CAP[kind]
+    if have + len(chunk) > cap: os.path.exists(tmp) and os.remove(tmp); bad('too_big', cap=cap)
     with open(tmp, 'ab') as f: f.write(chunk)
     if part < parts: out({'ok': True, 'part': part})
     with open(tmp, 'rb') as f: data = f.read()
     os.remove(tmp)
     ext = sniff(data)
-    if not ext or (kind in IMG_KINDS) != (ext in ('.gif', '.png', '.jpg', '.webp')): bad('bad_type', why='Pictures: GIF, PNG, JPG, WebP. Sounds: MP3, OGG, WAV.')
+    if not ext or (not hold and (kind in IMG_KINDS) != (ext in ('.gif', '.png', '.jpg', '.webp'))): bad('bad_type', why='Pictures: GIF, PNG, JPG, WebP. Sounds: MP3, OGG, WAV.')
     data = strip_meta(data, ext)
     r = str(req.get('rating') or '').upper(); ri = RATINGS.index(r) if r in RATINGS else None
-    if ri is not None and ri > WALL and a[0] == 'sfw': a = ['nsfw'] + a[1:]
+    if not hold and ri is not None and ri > WALL and a[0] == 'sfw': a = ['nsfw'] + a[1:]
     stem = re.sub(r'[^a-z0-9]+', '-', os.path.splitext(str(req.get('name') or 'item'))[0].lower()).strip('-')[:60] or 'item'
-    d = os.path.join(M, *a); os.makedirs(d, exist_ok=True); fn = stem + ext; n = 2
+    d = HOLD_DIRS[a[0]] if hold else os.path.join(M, *a); os.makedirs(d, exist_ok=True); fn = stem + ext; n = 2
     while os.path.exists(os.path.join(d, fn)): fn = '%s-%d%s' % (stem, n, ext); n += 1
     with open(os.path.join(d, fn), 'wb') as f: f.write(data)
     meta = jread(META, {}); iid = os.path.splitext(fn)[0]
@@ -299,6 +424,11 @@ def op_put(req):
     if r in RATINGS: meta[iid]['rating'] = r
     jwrite(META, meta)
     log('put', '/'.join(a + [fn]), None, {'size': len(data), 'rating': r or None})
+    if hold:
+        meta[iid]['file'] = a[0] + '/' + fn; meta[iid]['name'] = ''   # HOLDING: the description is given by staff
+        if ext in ('.mp3', '.ogg', '.wav'): meta[iid]['kind'] = 'ringtones'
+        elif ext == '.gif': meta[iid]['kind'] = 'gifs'
+        jwrite(META, meta); r = hold_thumb(hold_rec(a[0], fn, meta)); out({'ok': True, 'item': r})
     out({'ok': True, 'item': thumb(item_of(a + [fn], meta, {}))})
 
 

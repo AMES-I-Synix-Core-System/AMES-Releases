@@ -12,7 +12,7 @@ One JSON request on stdin, one JSON answer on stdout.
   log   {n}                              the last changes
   HOLDING (2026-12-22): path 'hold' / 'hold/rejected' - staff-only waiting room, never live. move hold -> a live folder = goes live
     (needs a name and a rating; the rating decides SFW / 18+). move a live item -> 'hold' pulls it back.
-  pool  {kind}                           the live free pool: the SFW AMES items as they were at the last DEPLOY (for the apps)
+  pool  {kind}                           the live free pool: the SFW + NSFW AMES items as they were at the last DEPLOY (for the apps)
   deploy_status / deploy                 2026-12-23: what is waiting vs live; DEPLOY makes the folders the live pool
   put   {path, name, part, parts, upid, data, rating?}   upload (1 MB parts); checked by content, size-capped, photo data stripped
 Nothing is ever deleted. Every change is written to _admin/log.jsonl (kept for ever).
@@ -469,16 +469,18 @@ POOL_KINDS = ('gifs', 'stx', 'fxstx', 'wallpapers', 'emojis', 'ringtones', 'noti
 
 
 def pool_scan(kind):
-    base = os.path.join(M, 'sfw', kind, 'ames'); meta = jread(META, {}); cache = {}; items = []
-    dirs = [(base, ['sfw', kind, 'ames'])]
-    for g in sorted(os.listdir(base)) if os.path.isdir(base) else []:
-        if SEG.match(g) and os.path.isdir(os.path.join(base, g)): dirs.append((os.path.join(base, g), ['sfw', kind, 'ames', g]))
-    for dd, aa in dirs:
-        for n in files_in(dd):
-            r = item_of(aa + [n], meta, cache)
-            if r['flag']: continue   # flagged items stay out of the pool until staff look
-            items.append({'f': r['file'], 'name': r['name'], 'group': r['group'], 'size': r['size'], 'ext': r['ext']})
-            if len(items) >= 5000: break
+    """SFW and NSFW AMES items of a kind (author 2026-12-23: NSFW goes in the pool too; 18+ gate at go-live). r18 marks NSFW."""
+    meta = jread(META, {}); cache = {}; items = []
+    for area in AREAS:
+        base = os.path.join(M, area, kind, 'ames'); dirs = [(base, [area, kind, 'ames'])]
+        for g in sorted(os.listdir(base)) if os.path.isdir(base) else []:
+            if SEG.match(g) and os.path.isdir(os.path.join(base, g)): dirs.append((os.path.join(base, g), [area, kind, 'ames', g]))
+        for dd, aa in dirs:
+            for n in files_in(dd):
+                r = item_of(aa + [n], meta, cache)
+                if r['flag']: continue   # flagged items stay out of the pool until staff look
+                items.append({'f': r['file'], 'name': r['name'], 'group': r['group'], 'size': r['size'], 'ext': r['ext'], 'r18': area == 'nsfw'})
+                if len(items) >= 10000: return items
     return items
 
 

@@ -12,6 +12,7 @@ One JSON request on stdin, one JSON answer on stdout.
   log   {n}                              the last changes
   HOLDING (2026-12-22): path 'hold' / 'hold/rejected' - staff-only waiting room, never live. move hold -> a live folder = goes live
     (needs a name and a rating; the rating decides SFW / 18+). move a live item -> 'hold' pulls it back.
+  pool  {kind}                           the free pool: every SFW AMES item of a kind (for the apps, through the key server)
   put   {path, name, part, parts, upid, data, rating?}   upload (1 MB parts); checked by content, size-capped, photo data stripped
 Nothing is ever deleted. Every change is written to _admin/log.jsonl (kept for ever).
 """
@@ -19,14 +20,14 @@ import base64, fcntl, hashlib, json, os, re, sys, time
 
 M = os.environ.get('AN2C_MEDIA_ROOT', '/srv/an2c-media')
 ADM = os.path.join(M, '_admin'); META = os.path.join(ADM, 'meta.json'); LOG = os.path.join(ADM, 'log.jsonl')
-AREAS = ('sfw', 'nsfw'); KINDS = ('emojis', 'gifs', 'stx', 'wallpapers', 'ringtones', 'notifications'); SECS = ('ames', 'users')
+AREAS = ('sfw', 'nsfw'); KINDS = ('emojis', 'gifs', 'stx', 'fxstx', 'wallpapers', 'ringtones', 'notifications'); SECS = ('ames', 'users')   # fxstx (2026-12-22): sound stickers, 2-12 s
 RATINGS = ['G', 'PG', 'PG-13', 'R', 'NC-17', 'X', 'XXX']; WALL = RATINGS.index('R')
 SEG = re.compile(r'^[a-z0-9][a-z0-9_-]{0,60}$'); FN = re.compile(r'^[A-Za-z0-9][A-Za-z0-9._-]{0,120}$')
 MIME = {'.webp': 'image/webp', '.png': 'image/png', '.gif': 'image/gif', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
         '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg', '.wav': 'audio/wav'}
 THUMB_MAX = 160000
-IMG_KINDS = ('emojis', 'gifs', 'stx', 'wallpapers'); SND_KINDS = ('ringtones', 'notifications')
-CAP = {'emojis': 256 * 1024, 'gifs': 8 << 20, 'stx': 1 << 20, 'wallpapers': 10 << 20, 'ringtones': 2 << 20, 'notifications': 512 * 1024}
+IMG_KINDS = ('emojis', 'gifs', 'stx', 'wallpapers'); SND_KINDS = ('ringtones', 'notifications', 'fxstx')
+CAP = {'emojis': 256 * 1024, 'gifs': 8 << 20, 'stx': 1 << 20, 'wallpapers': 10 << 20, 'ringtones': 2 << 20, 'notifications': 512 * 1024, 'fxstx': 1 << 20}
 UP = os.path.join(ADM, 'up')
 HOLD = os.path.join(M, '_holding'); HOLD_DIRS = {'hold': HOLD, 'hold/rejected': os.path.join(HOLD, 'rejected')}
 HOLD_CAP = 10 << 20
@@ -432,6 +433,22 @@ def op_put(req):
     out({'ok': True, 'item': thumb(item_of(a + [fn], meta, {}))})
 
 
+def op_pool(req):
+    kind = str(req.get('kind') or '')
+    if kind not in ('gifs', 'stx', 'fxstx', 'wallpapers', 'emojis', 'ringtones', 'notifications'): bad('bad_kind')
+    base = os.path.join(M, 'sfw', kind, 'ames'); meta = jread(META, {}); cache = {}; items = []
+    dirs = [(base, ['sfw', kind, 'ames'])]
+    for g in sorted(os.listdir(base)) if os.path.isdir(base) else []:
+        if SEG.match(g) and os.path.isdir(os.path.join(base, g)): dirs.append((os.path.join(base, g), ['sfw', kind, 'ames', g]))
+    for dd, aa in dirs:
+        for n in files_in(dd):
+            r = item_of(aa + [n], meta, cache)
+            if r['flag']: continue   # flagged items stay out of the pool until staff look
+            items.append({'f': r['file'], 'name': r['name'], 'group': r['group'], 'size': r['size'], 'ext': r['ext']})
+            if len(items) >= 5000: break
+    out({'ok': True, 'kind': kind, 'items': items})
+
+
 def op_log(req):
     n = max(1, min(int(req.get('n') or 50), 500))
     try:
@@ -445,7 +462,7 @@ def main():
     except ValueError: bad('bad_json')
     if not isinstance(req, dict): bad('bad_json')
     os.makedirs(ADM, exist_ok=True)
-    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log, 'put': op_put}.get(op)
+    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log, 'put': op_put, 'pool': op_pool}.get(op)
     if not fn: bad('bad_op')
     with open(os.path.join(ADM, 'lock'), 'a') as lk:
         fcntl.flock(lk, fcntl.LOCK_EX if op in ('set', 'move', 'put') else fcntl.LOCK_SH)

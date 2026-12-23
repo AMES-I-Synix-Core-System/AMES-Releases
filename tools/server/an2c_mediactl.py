@@ -12,7 +12,8 @@ One JSON request on stdin, one JSON answer on stdout.
   log   {n}                              the last changes
   HOLDING (2026-12-22): path 'hold' / 'hold/rejected' - staff-only waiting room, never live. move hold -> a live folder = goes live
     (needs a name and a rating; the rating decides SFW / 18+). move a live item -> 'hold' pulls it back.
-  pool  {kind}                           the free pool: every SFW AMES item of a kind (for the apps, through the key server)
+  pool  {kind}                           the live free pool: the SFW AMES items as they were at the last DEPLOY (for the apps)
+  deploy_status / deploy                 2026-12-23: what is waiting vs live; DEPLOY makes the folders the live pool
   put   {path, name, part, parts, upid, data, rating?}   upload (1 MB parts); checked by content, size-capped, photo data stripped
 Nothing is ever deleted. Every change is written to _admin/log.jsonl (kept for ever).
 """
@@ -463,9 +464,11 @@ def op_put(req):
     out({'ok': True, 'item': thumb(item_of(a + [fn], meta, {}))})
 
 
-def op_pool(req):
-    kind = str(req.get('kind') or '')
-    if kind not in ('gifs', 'stx', 'fxstx', 'wallpapers', 'emojis', 'ringtones', 'notifications'): bad('bad_kind')
+PUB = os.path.join(ADM, 'published.json')   # 2026-12-23: the live pool = what was there at the last DEPLOY
+POOL_KINDS = ('gifs', 'stx', 'fxstx', 'wallpapers', 'emojis', 'ringtones', 'notifications')
+
+
+def pool_scan(kind):
     base = os.path.join(M, 'sfw', kind, 'ames'); meta = jread(META, {}); cache = {}; items = []
     dirs = [(base, ['sfw', kind, 'ames'])]
     for g in sorted(os.listdir(base)) if os.path.isdir(base) else []:
@@ -476,7 +479,45 @@ def op_pool(req):
             if r['flag']: continue   # flagged items stay out of the pool until staff look
             items.append({'f': r['file'], 'name': r['name'], 'group': r['group'], 'size': r['size'], 'ext': r['ext']})
             if len(items) >= 5000: break
-    out({'ok': True, 'kind': kind, 'items': items})
+    return items
+
+
+def count_files(top):
+    n = 0
+    for root, _ds, fs in os.walk(top):
+        n += sum(1 for f in fs if os.path.splitext(f)[1].lower() in MIME)
+    return n
+
+
+def op_pool(req):
+    kind = str(req.get('kind') or '')
+    if kind not in POOL_KINDS: bad('bad_kind')
+    pub = jread(PUB, {})
+    items = [i for i in (pub.get('kinds', {}).get(kind) or []) if os.path.isfile(os.path.join(M, i['f']))]
+    out({'ok': True, 'kind': kind, 'items': items, 'deployed': pub.get('at', 0)})
+
+
+def deploy_diff():
+    pub = jread(PUB, {}).get('kinds', {}); res = {}; now = {}
+    for k in POOL_KINDS:
+        cur = pool_scan(k); now[k] = cur
+        a = {i['f']: i for i in cur}; b = {i['f']: i for i in (pub.get(k) or [])}
+        changed = sum(1 for f in a if f in b and a[f]['name'] != b[f].get('name'))
+        res[k] = {'live': len(b), 'ready': len(a), 'new': len([f for f in a if f not in b]),
+                  'gone': len([f for f in b if f not in a]), 'renamed': changed, 'nsfw': count_files(os.path.join(M, 'nsfw', k))}
+    return res, now
+
+
+def op_deploy_status(req):
+    res, _ = deploy_diff(); pub = jread(PUB, {})
+    out({'ok': True, 'kinds': res, 'deployed': pub.get('at', 0)})
+
+
+def op_deploy(req):
+    res, now = deploy_diff(); at = int(time.time())
+    jwrite(PUB, {'at': at, 'kinds': now})
+    log('deploy', '', {k: v['live'] for k, v in res.items()}, {k: v['ready'] for k, v in res.items()})
+    out({'ok': True, 'kinds': res, 'deployed': at})
 
 
 def op_log(req):
@@ -492,10 +533,10 @@ def main():
     except ValueError: bad('bad_json')
     if not isinstance(req, dict): bad('bad_json')
     os.makedirs(ADM, exist_ok=True)
-    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log, 'put': op_put, 'pool': op_pool}.get(op)
+    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log, 'put': op_put, 'pool': op_pool, 'deploy_status': op_deploy_status, 'deploy': op_deploy}.get(op)
     if not fn: bad('bad_op')
     with open(os.path.join(ADM, 'lock'), 'a') as lk:
-        fcntl.flock(lk, fcntl.LOCK_EX if op in ('set', 'move', 'put') else fcntl.LOCK_SH)
+        fcntl.flock(lk, fcntl.LOCK_EX if op in ('set', 'move', 'put', 'deploy') else fcntl.LOCK_SH)
         fn(req)
 
 

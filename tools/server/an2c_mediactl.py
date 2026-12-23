@@ -522,6 +522,29 @@ def op_deploy(req):
     out({'ok': True, 'kinds': res, 'deployed': at})
 
 
+def op_drive_key(req):
+    """2026-12-23: the M: drive button in AMES DEV. Puts this PC's drive key in mediaadm's keys, file access only (SFTP).
+    One line per PC name; the key server's own line is never touched."""
+    pub = str(req.get('pub') or '').strip()
+    m = re.match(r'^ssh-ed25519 [A-Za-z0-9+/]{60,80}={0,2} (ames-media-drive-[A-Za-z0-9._-]{1,40})$', pub)
+    if not m: bad('bad_key')
+    sftp = '/usr/lib/openssh/sftp-server'
+    if not os.path.exists(sftp): bad('no_sftp_server')
+    ak = os.path.expanduser('~/.ssh/authorized_keys')
+    try:
+        lines = open(ak).read().splitlines()
+    except OSError:
+        bad('no_keys_file')
+    keep = [l for l in lines if not l.rstrip().endswith(' ' + m.group(1))]
+    keep.append('restrict,command="%s -u 0002" %s' % (sftp, pub))
+    tmp = ak + '.tmp'
+    with open(tmp, 'w') as f:
+        f.write('\n'.join(keep) + '\n')
+    os.chmod(tmp, 0o600); os.replace(tmp, ak)
+    log('drive_key', '', '', m.group(1))
+    out({'ok': True, 'user': 'mediaadm', 'root': M, 'name': m.group(1)})
+
+
 def op_log(req):
     n = max(1, min(int(req.get('n') or 50), 500))
     try:
@@ -535,10 +558,10 @@ def main():
     except ValueError: bad('bad_json')
     if not isinstance(req, dict): bad('bad_json')
     os.makedirs(ADM, exist_ok=True)
-    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log, 'put': op_put, 'pool': op_pool, 'deploy_status': op_deploy_status, 'deploy': op_deploy}.get(op)
+    op = req.get('op'); fn = {'tree': op_tree, 'list': op_list, 'get': op_get, 'set': op_set, 'move': op_move, 'log': op_log, 'put': op_put, 'pool': op_pool, 'deploy_status': op_deploy_status, 'deploy': op_deploy, 'drive_key': op_drive_key}.get(op)
     if not fn: bad('bad_op')
     with open(os.path.join(ADM, 'lock'), 'a') as lk:
-        fcntl.flock(lk, fcntl.LOCK_EX if op in ('set', 'move', 'put', 'deploy') else fcntl.LOCK_SH)
+        fcntl.flock(lk, fcntl.LOCK_EX if op in ('set', 'move', 'put', 'deploy', 'drive_key') else fcntl.LOCK_SH)
         fn(req)
 
 

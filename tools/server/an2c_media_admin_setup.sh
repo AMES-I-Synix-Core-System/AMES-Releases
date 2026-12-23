@@ -17,7 +17,8 @@ install -d -o media -g media -m 2770 "$M/_admin"
 PUB=$(curl -4 -fsS --max-time 60 https://keys.mnsh.net/v1/media/pubkey)
 case "$PUB" in ssh-ed25519\ *) ;; *) echo "STOP: key server is not 1.0.24 yet (run DEPLOY in AMES DEV first)"; exit 1;; esac
 install -d -o mediaadm -g mediaadm -m 700 /var/lib/mediaadm/.ssh
-echo "restrict,from=\"66.23.228.236\",command=\"/usr/local/sbin/an2c-mediactl\" $PUB" > /var/lib/mediaadm/.ssh/authorized_keys
+KEEP=$(grep -E ' ames-media-drive-[A-Za-z0-9._-]+$' /var/lib/mediaadm/.ssh/authorized_keys 2>/dev/null || true)   # 2026-12-23: keep the M: drive keys
+{ echo "restrict,from=\"66.23.228.236\",command=\"/usr/local/sbin/an2c-mediactl\" $PUB"; if [ -n "$KEEP" ]; then echo "$KEEP"; fi; } > /var/lib/mediaadm/.ssh/authorized_keys
 chown mediaadm:mediaadm /var/lib/mediaadm/.ssh/authorized_keys; chmod 600 /var/lib/mediaadm/.ssh/authorized_keys
 if sshd -T 2>/dev/null | grep -qi '^allowusers'; then echo "NOTE: sshd has AllowUsers - add mediaadm there"; fi
 R=$(echo '{"op":"tree"}' | su -s /bin/sh mediaadm -c /usr/local/sbin/an2c-mediactl | head -c 2000)

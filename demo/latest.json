@@ -1,11 +1,11 @@
 {
-  "version": "10.0.67",
-  "notes": "10.0.67: small fixes.",
-  "pub_date": "2026-12-23T01:03:17Z",
+  "version": "10.0.68",
+  "notes": "10.0.68: N2C - FX-STX sound stickers and Wallpapers tabs, favourites, the AMES free pool.",
+  "pub_date": "2026-12-23T05:14:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU21Zcm95cHhEZlUrMXFUclJ1VC9pQzJWVDNvRXR2RzJmZHpGS05yUFptOTdCbHJRMmovcm5qeDNHL3o1enJFcXI5Z1ZpUDJlSXBmMGlwaGpTZnNiWFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3Nzk2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC42N194NjQtc2V0dXAuZXhlCkVaVFduTnFsalBacFlYTmJJdUFiVlo4U3laamEzZkVqUnhWcjhjYXJ1V1Z1cVJqS0tyU2Z1elVSOUJBenl2Uzd6amxsU2xWV1B2d1E5aDhqUmZxSkF3PT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.67/AMES_BETA_DEMO_10.0.67_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2lBU29kU0Zqc2F6YXlSZ0NlTnViYlNDMGJ4eHZTMFRpUldsMmhOSDNsZHFJelUvc0lFR2l1WURZL1RrZWc0eVVlblVPanZsRTJxREFiT1I1cEJYN1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAyODY5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC42OF94NjQtc2V0dXAuZXhlCkR6WVQwMTZGdlN3c0h1QmFpQ3NRbEIzWkhtRWJLZXpFcFM0MzV3WElQL25KNS9zbjNxVHBQZmZIaGRleXpxQ3VtR2lxYWt1TFBHZ21mVlk5YVc0eERnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.68/AMES_BETA_DEMO_10.0.68_x64-setup.exe"
     }
   }
 }

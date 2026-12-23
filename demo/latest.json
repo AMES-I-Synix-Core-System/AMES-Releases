@@ -1,11 +1,11 @@
 {
-  "version": "10.0.66",
-  "notes": "10.0.66: N2C - one button for Emoji, GIFs and stickers; the AMES N2C logo goes back to the blank home.",
-  "pub_date": "2026-12-23T00:40:00Z",
+  "version": "10.0.67",
+  "notes": "10.0.67: small fixes.",
+  "pub_date": "2026-12-23T01:03:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2hUZWdlT3N6U3BjZHo2cjA1Z3BrRlBLaGxiS0psMUpNMjBGVUJFeXF2U0M3V1ZKelk5bkI5WjBLSGdBRGRLOXBxNzhBSEhZalEzcFk2YTFCMTFCc0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg2Mzk5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC42Nl94NjQtc2V0dXAuZXhlCm8ySDhid1Z0M2t4N0JRVlpVVTFOa3JIbTVMMHNoK0F4M1JCYW5YUndQbGlXcm9NeERVeUVwNHpYQkhJaVF5SWZQNnpSMHhkQlF6TXQ4NXpLdnpaNkJBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.66/AMES_BETA_DEMO_10.0.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU21Zcm95cHhEZlUrMXFUclJ1VC9pQzJWVDNvRXR2RzJmZHpGS05yUFptOTdCbHJRMmovcm5qeDNHL3o1enJFcXI5Z1ZpUDJlSXBmMGlwaGpTZnNiWFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3Nzk2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC42N194NjQtc2V0dXAuZXhlCkVaVFduTnFsalBacFlYTmJJdUFiVlo4U3laamEzZkVqUnhWcjhjYXJ1V1Z1cVJqS0tyU2Z1elVSOUJBenl2Uzd6amxsU2xWV1B2d1E5aDhqUmZxSkF3PT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.67/AMES_BETA_DEMO_10.0.67_x64-setup.exe"
     }
   }
 }

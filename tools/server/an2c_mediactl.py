@@ -238,6 +238,8 @@ def op_tree(req):
 
 def op_list(req):
     if is_hold_dir(req.get('path')): return hold_list(req)
+    p = str(req.get('path') or '').strip('/')
+    if p == 'all' or (p.count('/') == 1 and p.split('/')[0] in AREAS and p.split('/')[1] in KINDS): return wide_list(req, p)
     a = split_dir(req.get('path')); d = os.path.join(M, *a)
     q = str(req.get('q') or '').strip().lower()[:80]; flagged = bool(req.get('flagged'))
     per = max(1, min(int(req.get('per') or 120), 300)); page = max(0, int(req.get('page') or 0))
@@ -256,6 +258,31 @@ def op_list(req):
     out({'ok': True, 'path': '/'.join(a), 'total': total, 'page': page, 'per': per, 'items': recs})
 
 
+def wide_list(req, p):
+    """'all' (filtered by kinds / areas) or 'area/kind' (every section and folder of that kind)."""
+    if p == 'all':
+        kinds = [k for k in (req.get('kinds') or KINDS) if k in KINDS]; areas = [x for x in (req.get('areas') or AREAS) if x in AREAS]
+    else:
+        areas, kinds = [p.split('/')[0]], [p.split('/')[1]]
+    q = str(req.get('q') or '').strip().lower()[:80]; flagged = bool(req.get('flagged'))
+    per = max(1, min(int(req.get('per') or 300), 300)); page = max(0, int(req.get('page') or 0))
+    meta = jread(META, {}); cache = {}; recs = []
+    for area in areas:
+        for kind in kinds:
+            for sec in SECS:
+                base = os.path.join(M, area, kind, sec)
+                if not os.path.isdir(base): continue
+                dirs = [(base, [area, kind, sec])] + [(os.path.join(base, g), [area, kind, sec, g]) for g in sorted(os.listdir(base)) if SEG.match(g) and os.path.isdir(os.path.join(base, g))]
+                for dd, aa in dirs:
+                    for n in files_in(dd):
+                        r = item_of(aa + [n], meta, cache)
+                        if flagged and not r['flag']: continue
+                        if q and q not in (r['name'] + ' ' + r['keywords'] + ' ' + r['note'] + ' ' + r['id']).lower(): continue
+                        recs.append(r)
+    total = len(recs); recs = [thumb(r) for r in recs[page * per:(page + 1) * per]]
+    out({'ok': True, 'path': p, 'total': total, 'page': page, 'per': per, 'items': recs})
+
+
 def op_get(req):
     hf = hold_file(req.get('file'))
     a = [hf[0], hf[1]] if hf else split_file(req.get('file')); p = os.path.join(HOLD_DIRS[hf[0]], hf[1]) if hf else os.path.join(M, *a)
@@ -270,7 +297,10 @@ def relocate(a, dest, meta, rating_idx):
     src = os.path.join(M, *a); name = a[-1]; dd = os.path.join(M, *dest); dst = os.path.join(dd, name)
     if dest[0] == 'sfw' and rating_idx is not None and rating_idx > WALL: bad('above_r', why='Rated above R - it has to stay behind the 18+ wall.')
     if dest[0] == 'sfw' and a[0] == 'nsfw' and rating_idx is None: bad('rate_first', why='Give it a rating of R or under before it leaves 18+.')
-    if dest[1] != a[1]: bad('kind_change', why='An item stays in its own kind (emojis, GIFs, STX ...).')
+    if dest[1] != a[1]:   # 2026-12-23: a kind can change (wrong place) - a picture stays a picture, a sound a sound
+        pic = os.path.splitext(a[-1])[1].lower() in ('.gif', '.png', '.jpg', '.jpeg', '.webp')
+        if (dest[1] in IMG_KINDS) != pic: bad('kind_change', why='A picture can only go to Emoji / GIF / STX / Wallpaper, a sound to FX-STX / Ringtones / Message tones.')
+        if os.path.getsize(os.path.join(M, *a)) > CAP[dest[1]]: bad('too_big', cap=CAP[dest[1]])
     if os.path.abspath(dst) == os.path.abspath(src): return a
     if os.path.exists(dst): bad('name_taken')
     os.makedirs(dd, exist_ok=True)

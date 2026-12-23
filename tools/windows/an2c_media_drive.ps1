@@ -3,7 +3,7 @@
 # Makes its own PC key (no passphrase, so M: can come back at sign-in), tells the server about it once, mounts M:, and
 # adds AN2C-MEDIA.cmd to Startup.
 $ErrorActionPreference = 'Continue'
-$C = '__COMMIT__'
+$C = '27f5807f5f310fbfdf7be62c785333659ac5e362'
 $IP = '135.126.199.138'
 $Letter = 'M:'
 $ssh = "$env:USERPROFILE\.ssh"

@@ -1,11 +1,11 @@
 {
-  "version": "10.0.77",
-  "notes": "10.0.77: B-COS screen fits below the top bar.",
-  "pub_date": "2026-12-24T18:34:45Z",
+  "version": "10.0.78",
+  "notes": "10.0.78: small fixes.",
+  "pub_date": "2026-12-24T19:00:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3Y2bDN1N3RPdHlrRDdSZFhDd1MzckJ5cEVoMk9tSldVeVF1STE0SzRjSnJRTWFRcENlNU45VVJiak4rYlpQV3EwR2Q5d2k2NzEybTM5akI4SnhOSEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM3Mjg1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC43N194NjQtc2V0dXAuZXhlCk5HcFJBT04rSVBKR0c5YUVUTjkybXpCV1NUZ20yTEVhSC9HblBndytMR2xlNk9IMXB2REZoc3JZRGtBcTExZFNpS2UwVWdYRUxHbWNJUE5HVXZ6VkFnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.77/AMES_BETA_DEMO_10.0.77_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2lxNXRMdGJDOE9VVXZIenZTV2Q0Rmowb1lPeDNNU0RGWGR3U2kvNXZiR3R5NW5nT3Q3K2VEMHpxM3NuMWJ0UWRsYWVNM3dCS1M0Vmp0NlJZZldrQ2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM4ODM0CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC43OF94NjQtc2V0dXAuZXhlCmFUTFRTWDlVMnc1U2dZRjQ3VHhtNW1RL3hIUmczRGlSYUE0TnRFUlg2WUJ6anQwb3VWWlJ3S3JDdUw0dnNLY0loWW5YRzIxSXhDckFnNzRBQUpZYkNnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.78/AMES_BETA_DEMO_10.0.78_x64-setup.exe"
     }
   }
 }

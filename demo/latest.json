@@ -1,11 +1,11 @@
 {
-  "version": "10.0.79",
-  "notes": "10.0.79: small fixes.",
-  "pub_date": "2026-12-24T21:06:27Z",
+  "version": "10.0.81",
+  "notes": "B.A.S.H. now opens the full A/D panel (all tiles); EXIT/Disengage signs out; B.A.S.H. starts faster.",
+  "pub_date": "2026-12-24T22:53:09Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3ZCRVNTUXp3YkVQbjAwcUdwSmVVRTJHbWJUUllCRWdhUUE4MEplNC92a0grSzhwYmZyckx5d0tqTithUFJtZ1pXblI4aWhCV3dpbWNmWkwzczlvd2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ2Mzg2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC43OV94NjQtc2V0dXAuZXhlCmxmMWFXNEtJQ2dGRC9hYUc3WmdrSm9HNEhoUUp5dmF4V2FNRHpLMzIvN0FyRWJPQmh5UXNZVmRyUHhHMmEybVVuTzJhWW15bXlqTE9GZGp0QmtJSERBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.79/AMES_BETA_DEMO_10.0.79_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2sxT2FSdnBrTmREYXQ4cGJpcE0wQUxtUCttL1JDUkxMYURmamZ0a0xTUWJDSGhjU3R1VUdPa05WaXV5ZFFaYkJJZW9oM1BnbmlIQUp4R1VWaWdURndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyNzg5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44MV94NjQtc2V0dXAuZXhlCmdZblRSMkcva3ZPRzMxTStFMVRTRnhSbnB4QWFrRWJOVmdxbDN5SUdhbmZYRnBhU0oyeFNCVUgwSnZZazZGMUpzT2RnQnlIbXVvY0hvTzNidlpObEJnPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.81/AMES_BETA_DEMO_10.0.81_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "10.0.82",
-  "notes": "B.A.S.H. updates itself (key server 1.0.32 - press DEPLOY).",
-  "pub_date": "2026-12-24T23:25:40Z",
+  "version": "10.0.85",
+  "notes": "AMES Math is the Math module; UMU (Universal Module Update) on the rail; module build numbers (v01.00.01 - mth). Key server 1.0.33 - press DEPLOY.",
+  "pub_date": "2026-12-25T02:41:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3Q4NHBieTlLRlk5Z05BdDc3eXkxOU12Rjg4R0hzVTJ6b2dyc0s0VHU4ajQxK0ZOWEtlejBiQUpJNy9qSWFaNTIwL1BYU0k4aTU3bGJpUysyN1NFMlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU0NzM5CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44Ml94NjQtc2V0dXAuZXhlCm1yOEsyOTBQYSs3UHNsT2hnQ0hRZithcFdISWtYMTBwajI3NGpRR2krYlIrWElnY0x2a2lZbGVJUEJScmxZdFNUNlRxZ3lFMTVIOWVQWDRRNzd0ekNnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.82/AMES_BETA_DEMO_10.0.82_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2x1Wnd0VmZkcC9Qem1GeitIeGx4dEpTK29DcXJjM0Y5cFIxeDJHQjlXTjJWQjRyOWNsVURLOWdkNlpyVytLR2phQjdSMDVmVExKdDRsU21nUXZGQXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY2NTA3CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44NV94NjQtc2V0dXAuZXhlCmpHeStJTUM0dzZkN0lxcGorcmd1amVwQnRpZlpCbjEwOEQ4Rm0zdnAvZlAwSFMzaUIzUUhnU0ZtcStyRStEcm5WU0FLQ0Z1VEVKWlkwbXgyVnBYWERRPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.85/AMES_BETA_DEMO_10.0.85_x64-setup.exe"
     }
   }
 }

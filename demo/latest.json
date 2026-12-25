@@ -1,11 +1,11 @@
 {
-  "version": "10.1.0",
-  "notes": "AMES v10.01.00. The Compactor Bin and Search are on the Nav Bar now (off the Core Plexus). EXIT / FOLD / SEMA sit at the top right of the Workspace. Notes that used to need an OK now go to the Official Message Center. Chippy's button reads Disengage AMES.",
-  "pub_date": "2026-12-25T10:40:17Z",
+  "version": "10.1.1",
+  "notes": "v10.01.01: AMES Home Life is in AMES (house button on the rail). Home Database household lists now point to Home Life.",
+  "pub_date": "2026-12-25T20:28:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU202STVHdnVpM29veTJ3d3pSVE1SampySEJYOXJiYjJYL0ExNEJxWWdpSDdrTndNS3JOK3I5aWcxdVBIQzBMcE5WUWh4MnFPRU9sVlZOQnphUCtVT2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk1MjE2CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS4wX3g2NC1zZXR1cC5leGUKOVp6L0pOTWZSY3FlU0VkL2J1aW1CVnlpNzg1WjVPQXB2NmVYVER2OFlMWHBCTkt2K3BzWGhJL3pHLy90cDZXNTJHelloOW4xa1FjTHRDNENHdTk4QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.0/AMES_BETA_DEMO_10.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU29vU1pZNkxFeW9kSitLWjVseFMrbmlDMEg1RlJDUnBIRnJtdG9aZDNZMHJVaFNvb2lkR1RPV204UmRhbDBpVkQ0bEVCU1Y0NGlORFZYNzRib1R6YlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjMwNDc4CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS4xX3g2NC1zZXR1cC5leGUKSmtiV3RZdjhCR3BEWWd4RFYwVmZQQXVHUk42NmZ2RUpYSnBEYWdya0k1RVRMV1ppMWl4eW8veDBKQkx6UklLUXBzY3ZrNjhxV09uLzVGK1cxRDBaQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.1/AMES_BETA_DEMO_10.1.1_x64-setup.exe"
     }
   }
 }

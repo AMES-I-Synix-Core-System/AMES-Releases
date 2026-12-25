@@ -1,11 +1,11 @@
 {
-  "version": "10.0.87",
-  "notes": "AMES 10.0.87: AMES Docs (v01.00.01 - dws) is now the Docs module \u2014 AI bar, rewrite, proofread, saved buttons, comments, track changes, mail merge, Word/PDF, Writer's Engine plug-in.",
-  "pub_date": "2026-12-25T05:16:36Z",
+  "version": "10.0.88",
+  "notes": "AMES Arts & Design is now the Graphic Design module (GWS): design studio, photo editor and drawing in one, with the AI bar, saved buttons, design check, 10 templates and PNG/JPG/SVG/PDF saving. Its fonts are carried inside. The \u03a3 tools plug in later.",
+  "pub_date": "2026-12-25T06:10:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3RhT2lLREw0a0VNS0pEekxPSVdSUlFsMTNUTWl0eHdJVlhhWXZDd0J3RWNGYXBRbDVYbS9zUEEvUkJ6eHRqSXNDand4eFBZL1MrLzQ5WFUweEgzVWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc1Nzk1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44N194NjQtc2V0dXAuZXhlCnFVUDdjZmVtRStGam1GOVJMazFMN29DYURvc1VoMUhKZEc3dElmTkxHUWFKVUZjSXhBSlJEK29kNmx3SFZ4MS9ZZVdtTnJrQ0grYXZUV3NkUEtlc0RnPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.87/AMES_BETA_DEMO_10.0.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU205NzdOem5CTGMzaDVSTUE0dlNwZ3FsMkZhc3NRQmRkUEFhcmgydThGcFJTcitQdGhGTVUxR25KcW10Y1lKcXNOaDNmdzRUczVDaGNDQThNbTZnU2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc5MDQwCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44OF94NjQtc2V0dXAuZXhlCmRhYklWV2ptUGFnVGpZQWRuelIwMklLNTFKTzVnYVA3L2VPUnM4V3dYQTdETlRKam5hYjc2Y2wzNnV4Mm1POFFwdDgwMWZHNlc2K2NYZnJHMmpZV0JBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.88/AMES_BETA_DEMO_10.0.88_x64-setup.exe"
     }
   }
 }

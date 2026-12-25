@@ -1,11 +1,11 @@
 {
-  "version": "10.0.85",
-  "notes": "AMES Math is the Math module; UMU (Universal Module Update) on the rail; module build numbers (v01.00.01 - mth). Key server 1.0.33 - press DEPLOY.",
-  "pub_date": "2026-12-25T02:41:48Z",
+  "version": "10.0.86",
+  "notes": "AMES 10.0.86: AMES Spreadsheets (v01.00.01 - sds) is now the Spreadsheets module \u2014 AI build bar, saved buttons, =AI(), versions, board and calendar views, protect, Simple/Pro.",
+  "pub_date": "2026-12-25T04:19:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2x1Wnd0VmZkcC9Qem1GeitIeGx4dEpTK29DcXJjM0Y5cFIxeDJHQjlXTjJWQjRyOWNsVURLOWdkNlpyVytLR2phQjdSMDVmVExKdDRsU21nUXZGQXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY2NTA3CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44NV94NjQtc2V0dXAuZXhlCmpHeStJTUM0dzZkN0lxcGorcmd1amVwQnRpZlpCbjEwOEQ4Rm0zdnAvZlAwSFMzaUIzUUhnU0ZtcStyRStEcm5WU0FLQ0Z1VEVKWlkwbXgyVnBYWERRPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.85/AMES_BETA_DEMO_10.0.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2w5ZXpKSmZTL1RmRzhmbFZ3V1F5V1d1RjVuN25VdXVFaUpsM0F6TFlXL3l6dzk0OXRBQkZCc2FRcWM4T0l2QXRQUGVkdFJCc1FUUk90ZXNqQWdoYncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcyMzgwCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44Nl94NjQtc2V0dXAuZXhlCk1HZXVIcTNiMVVOdTRaRVBGNWRhQzNNSzl6aG82blo1MThaK0QrYmFHMTlYRDd4YWRXRTJiVlVVYlFFMTBkSDNUS3BzTC9VcFpRUS9mR2N3RFlJMUNBPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.86/AMES_BETA_DEMO_10.0.86_x64-setup.exe"
     }
   }
 }

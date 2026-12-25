@@ -1,11 +1,11 @@
 {
-  "version": "10.0.89",
-  "notes": "AMES Home Database is now the Data workspace (dock button 5): 13 home templates (inventory, bills, warranties, car care, pets and more) on top of a full database builder \u2014 your own tables, links, views, queries and reports. The AI bar builds tables and answers questions from your real records; saved buttons run with no AI. Coming up shows warranties, bills and birthdays due soon. \u03a3DataBase plugs in later.",
-  "pub_date": "2026-12-25T06:54:14Z",
+  "version": "10.0.90",
+  "notes": "Four fixes: ZAP SETUP has an EXIT that keeps it closed (find it on the \u26a1 ZAP button). No more \"AMES stopped unexpectedly\" after an update. New Official Message Center in the bottom-left: updates and notes pop up, glide in, then fold into the left edge. A number pad button on PIN and password boxes.",
+  "pub_date": "2026-12-25T08:26:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU25KaTJGcHgrSnN5N285WXRjWWVXK25PRmhTWlB0aUZXRGNKSWN4WDdvVzVaNThrbUJzcElDUjN6Ymk5U1MyT1pRWkRBZkdMdTFYeGt5UEkyT1B4d3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgxNjUzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC44OV94NjQtc2V0dXAuZXhlCkRHL094bjhzWWRRVjFXSzFVaGxKRGpzSUZtdS9ueTl4Yk55YUR6MUtIdXN3V0Z0OE9PZElzeUJJWTFScllnVGxoZHFxQkh1Rnh3YjRWMjZmRVVHbkRBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.89/AMES_BETA_DEMO_10.0.89_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3Q5d2xmakpaam5INGp5Y1Y2U3AyRUhQRjJyaDc4aHNhT1FHcmlUTXh0S1JEUUhyR0t3Y3BsU3BiVHIxRlFnMFJEZHBUd1hleTdKcTBSRHo2eU4xZHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg3MTk4CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMC45MF94NjQtc2V0dXAuZXhlCnVOeVllMTZ6Z3JMeXJpM1licGV0S3YxdTU3QmpvOU83UXdGSC9qd0NuaW1veXptQXc0YjZqellXU0NYc1hYT0dFWEg4NERDYy8xbUdKeXlmd1JDWENRPT0K",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.0.90/AMES_BETA_DEMO_10.0.90_x64-setup.exe"
     }
   }
 }

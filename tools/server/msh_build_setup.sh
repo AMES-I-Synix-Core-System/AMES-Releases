@@ -15,7 +15,7 @@ export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
 apt-get install -y -qq build-essential clang lld llvm nsis git curl ca-certificates pkg-config jq \
   libwebkit2gtk-4.1-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev libxdo-dev >/dev/null
-if ! command -v node >/dev/null || [ "$(node -v | cut -c2-3)" -lt 22 ]; then
+if ! [ -x /usr/bin/npm ] || [ "$(/usr/bin/node -v | cut -c2-3)" -lt 22 ]; then
   curl -4 --max-time 120 -fsSL https://deb.nodesource.com/setup_22.x | bash - >/dev/null
   apt-get install -y -qq nodejs >/dev/null
 fi

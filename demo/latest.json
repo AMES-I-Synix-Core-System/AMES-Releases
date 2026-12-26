@@ -1,11 +1,11 @@
 {
-  "version": "10.1.8",
-  "notes": "v10.01.08: COS Smart Find (finds everything even misspelt, #tags, filters, learns) + Search Codex Light",
-  "pub_date": "2026-12-26T21:13:54Z",
+  "version": "10.1.9",
+  "notes": "v10.01.09: Smart Find fixes \u2014 one line per thing, TESN and every acronym findable, \"what is \u2026\" answers",
+  "pub_date": "2026-12-26T21:51:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU21pK3VaL1dva09XVGc5TSthUzJIL2cxY24xQ2Nmakpkb1lDWnBNdmxQdWdyWGRPVXczcGRoKzRFTzhkV1dGYk42a21HZlVyTnBNNENCR2E0MjA4VUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5NjMzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS44X3g2NC1zZXR1cC5leGUKTjJSZExIYlF6UXVvblJXRkRuVm5OVDhlbzZwektQS21lbGdYZTNrVjVZYU5DdmswL0FoaFdKbEpjTU9lU2dwVTBCeDdOV2hyRHJPTWJIMFFBaHNCQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.8/AMES_BETA_DEMO_10.1.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2tvWDI0R3pvQTNJTzVCMWNNY2NVZXpEWmxFU0krRElKakpqbVp3UmVkMzV5VCtLUURNdmRQc25SMEU5d05KNE91TFloMlltbnlqdHVvaFJmdzBVbVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIxODg3CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS45X3g2NC1zZXR1cC5leGUKMDNqNHdZYXNUcWI2cXRxSjI3bW9Ock5Na203Y2ZKSjRtN3NQNUs1Mi9ZL1lqdG5waWh2TkFVNWkzVzBnSzF1b3ZWZmNWUndmcEQ3TnRQV0w0Sk8zQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.9/AMES_BETA_DEMO_10.1.9_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "10.1.7",
-  "notes": "AMES BETA DEMO 10.1.7: sign-in and lock screen fixes.",
-  "pub_date": "2026-12-26T13:12:03Z",
+  "version": "10.1.8",
+  "notes": "v10.01.08: COS Smart Find (finds everything even misspelt, #tags, filters, learns) + Search Codex Light",
+  "pub_date": "2026-12-26T21:13:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU21FTnVUNWFUR1NtRHdJZUpJbHRlVTgxc1JUVTYrcXJCVU9tRFE3bWRKdHpOd3lCMGFRZlovNU9weDdzSFhOcUcwVCtXVjNxU1QyalRHWDQwQmpuOXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjkwNzIyCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS43X3g2NC1zZXR1cC5leGUKbE9teHJuM1VXeDZ4RkxkOG56VjkxbVJQMHljRU02TjgxN2Q4czNsYlFGanpsbkdLdkRUUlV3alh0c0pFYWNueWZKZjhIMm5FLzVxcTlTQ3pjOC9sQ1E9PQo=",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.7/AMES_BETA_DEMO_10.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU21pK3VaL1dva09XVGc5TSthUzJIL2cxY24xQ2Nmakpkb1lDWnBNdmxQdWdyWGRPVXczcGRoKzRFTzhkV1dGYk42a21HZlVyTnBNNENCR2E0MjA4VUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5NjMzCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS44X3g2NC1zZXR1cC5leGUKTjJSZExIYlF6UXVvblJXRkRuVm5OVDhlbzZwektQS21lbGdYZTNrVjVZYU5DdmswL0FoaFdKbEpjTU9lU2dwVTBCeDdOV2hyRHJPTWJIMFFBaHNCQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.8/AMES_BETA_DEMO_10.1.8_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "10.1.3",
-  "notes": "AMES BETA DEMO 10.1.3: small fixes (icons, Disengage, Toolkit EXIT/FOLD/SEMA at the bottom).",
-  "pub_date": "2026-12-26T04:51:21Z",
+  "version": "10.1.4",
+  "notes": "AMES BETA DEMO 10.1.4: AMES Mail \u2014 your PIN can open your saved mail password.",
+  "pub_date": "2026-12-26T05:32:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3FrRllJblhZU3lyZDUrWHVKWUFTaVIrM1h4OGNNbnVTT1ZMTnBqaGh6N0FiRDhYcnh2eWpTOGQ1M2FkRVhLQ2tMNWJaNnVFOVFOamhQdmFXZUpaNHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwNjgxCWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS4zX3g2NC1zZXR1cC5leGUKQ2VOMjJFQzV6UFh4cjc0MHl6YVlkOWdFUWtYREZGa3ZDVHdRbXdCSkN5bkljUkJ3RTFUc1NGL2Q0NVR4WkJCekMya3ArVDlCR1Z6bkFCVHZjdkdQQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.3/AMES_BETA_DEMO_10.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU2lKUTFOV3BjdUhHVENpV25ZSHJqa1gxK3JJMnRoYjNPQTRtT3R4NlJ1YWg1c0xFN21DYjB1a0JIQWdDZjdMVDRieUdaWVI4dThheWVjSnh1Rk9WQkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYzMTQ1CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS40X3g2NC1zZXR1cC5leGUKVm1NaCtNZll2WXhieDJRNExEUmxTdUlBZzJiS0luZW1hUnY5Y3kwSmprWWExeEE0NDZCSzAzMGJtK0pBL2ROeWVHZFlZWU56dmlrbmFRbzVmMXdGQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.4/AMES_BETA_DEMO_10.1.4_x64-setup.exe"
     }
   }
 }

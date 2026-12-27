@@ -1,11 +1,1 @@
-{
-  "version": "10.1.10",
-  "notes": "v10.01.10: WHAT'S NEW shows the current notes",
-  "pub_date": "2026-12-27T00:12:09Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU21oMGtrRm9aMTErUlc5ZUErTElWanpySXhnVHdqWkdPQ25hRjhKN1VjZDREeVU2dGVGOGxzb21RcytYWUY5K1VsK3VNSzlIdFpQNlBnRkNnSmhsYmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwMzI4CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS4xMF94NjQtc2V0dXAuZXhlCjJtOWxDSXNxakFRa1VUZjNMS0syVWZXOFZPUTM0N0tSWkZjejlQVUh2clJqa3ZJTnhleGhNMGRuRTAreHNRd2tLdWJrUkF5NzhONUhiVFRjakhyeUNBPT0K",
-      "url": "https://raw.githubusercontent.com/AMES-I-Synix-Core-System/AMES-Releases/main/releases/demo-v10.1.10/AMES_BETA_DEMO_10.1.10_x64-setup.exe"
-    }
-  }
-}
+{"version": "10.1.11", "notes": "v10.01.11: BETA DEMO updates now come from Midnight Sun Holdings' own server (GitHub is only the backup)", "pub_date": "2026-12-27T00:45:40Z", "platforms": {"windows-x86_64": {"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclg0ZlFIcUZFU3IvbnY5ZE5ZTmZLK3VVejFvNWMxRmVXbXNtNFArTXhNeWhMSlY2emRtV2pIMExXTmhPUkFwTUpKSlY3YkxhZ05QNXZ5OHNuSVRoMkdkZUlRZ3RSNFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMyMzM4CWZpbGU6QU1FU19CRVRBX0RFTU9fMTAuMS4xMV94NjQtc2V0dXAuZXhlCi9IZWkxOG9Hb1hwNmQ3cGZaWk43U2R5SWNNdlZMem9sMEV2cEtSVWJzbzN0WjhFLzVqSDU3WHJrOXpiTGp5aWR4Rk5MbXc3NkRObElNaFpLL0NGTENBPT0K", "url": "https://keys.mnsh.net/v1/demo/file/AMES_BETA_DEMO_10.1.11_x64-setup.exe"}}}
